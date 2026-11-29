@@ -1,14 +1,14 @@
 # 共起ネットワーク 分析レポート
 
-生成: 2026-11-28T03:03:07+00:00
+生成: 2026-11-29T01:49:50+00:00
 
 | 項目 | 値 |
 |---|---|
-| 記事数 | 5392 |
-| 対象期間 | 1970-01-01 〜 2026-11-28 |
-| 共起単位数（文） | 7961 |
-| ノード数 | 569（絞り込み前 12181） |
-| エッジ数 | 875（絞り込み前 146761） |
+| 記事数 | 5434 |
+| 対象期間 | 1970-01-01 〜 2026-11-29 |
+| 共起単位数（文） | 8004 |
+| ノード数 | 570（絞り込み前 12220） |
+| エッジ数 | 894（絞り込み前 147337） |
 
 [Gephi Lite で開く](https://lite.gephi.org/?file=https://raw.githubusercontent.com/popy48771-collab/network/main/out/network.gexf)
 
@@ -21,33 +21,33 @@
 | 1 | 飛鳥 | 語 | 223 | 2 | 0.0000 |
 | 2 | 藤原 | 語 | 202 | 2 | 0.0000 |
 | 3 | 宮都 | 語 | 143 | 2 | 0.0000 |
-| 4 | 職員 | 語 | 58 | 6 | 0.0000 |
-| 5 | 理由 | 語 | 57 | 6 | 0.0000 |
-| 6 | 相談窓口 | 語 | 45 | 6 | 0.0000 |
-| 7 | 障害 | 語 | 44 | 6 | 0.0000 |
-| 8 | 差別 | 語 | 41 | 6 | 0.0000 |
-| 9 | 解消 | 語 | 41 | 6 | 0.0000 |
-| 10 | 対応要領 | 語 | 40 | 6 | 0.0000 |
-| 11 | 能力 | 語 | 36 | 2 | 0.0000 |
-| 12 | 資質 | 語 | 36 | 2 | 0.0000 |
-| 13 | 宗教法人 | 語 | 34 | 4 | 0.0002 |
-| 14 | 改正案 | 語 | 34 | 1 | 0.0000 |
-| 15 | mext | 語 | 33 | 2 | 0.0000 |
-| 16 | 大使 | 語 | 33 | 6 | 0.0001 |
-| 17 | 経る | 語 | 32 | 4 | 0.0000 |
-| 18 | 文化観光推進法 | 政策・制度・法令 | 31 | 3 | 0.0000 |
-| 19 | 文化資源 | 政策・制度・法令 | 31 | 3 | 0.0000 |
-| 20 | 交付 | 語 | 31 | 3 | 0.0000 |
-| 21 | アーツカウンシル東京 | 組織・地域・人物 | 29 | 2 | 0.0002 |
-| 22 | 生きる | 語 | 29 | 2 | 0.0000 |
+| 4 | 著作権法 | 政策・制度・法令 | 68 | 1 | 0.0000 |
+| 5 | 職員 | 語 | 58 | 6 | 0.0000 |
+| 6 | 理由 | 語 | 57 | 6 | 0.0000 |
+| 7 | 相談窓口 | 語 | 45 | 6 | 0.0000 |
+| 8 | 障害 | 語 | 44 | 6 | 0.0000 |
+| 9 | 差別 | 語 | 41 | 6 | 0.0000 |
+| 10 | 解消 | 語 | 41 | 6 | 0.0000 |
+| 11 | 対応要領 | 語 | 40 | 6 | 0.0000 |
+| 12 | 能力 | 語 | 36 | 2 | 0.0000 |
+| 13 | 資質 | 語 | 36 | 2 | 0.0000 |
+| 14 | 宗教法人 | 語 | 34 | 3 | 0.0001 |
+| 15 | 改正案 | 語 | 34 | 2 | 0.0001 |
+| 16 | mext | 語 | 33 | 2 | 0.0000 |
+| 17 | 大使 | 語 | 33 | 6 | 0.0001 |
+| 18 | 経る | 語 | 32 | 4 | 0.0000 |
+| 19 | 文化観光推進法 | 政策・制度・法令 | 31 | 3 | 0.0000 |
+| 20 | 文化資源 | 政策・制度・法令 | 31 | 3 | 0.0000 |
+| 21 | 交付 | 語 | 31 | 3 | 0.0000 |
+| 22 | アーツカウンシル東京 | 組織・地域・人物 | 29 | 2 | 0.0002 |
 | 23 | 東京文化会館 | 文化施設 | 28 | 3 | 0.0000 |
 | 24 | 主催 | 語 | 28 | 4 | 0.0000 |
 | 25 | 会議資料 | 語 | 28 | 2 | 0.0000 |
-| 26 | 公募開始 | 語 | 27 | 3 | 0.0000 |
-| 27 | 寄付 | 語 | 27 | 3 | 0.0000 |
-| 28 | アーツカウンシル | 政策・制度・法令 | 26 | 3 | 0.0000 |
-| 29 | 収蔵庫 | 語 | 26 | 1 | 0.0000 |
-| 30 | 歌手 | 語 | 26 | 4 | 0.0001 |
+| 26 | 伝える | 語 | 27 | 3 | 0.0000 |
+| 27 | 公募開始 | 語 | 27 | 3 | 0.0000 |
+| 28 | 寄付 | 語 | 27 | 3 | 0.0000 |
+| 29 | アーツカウンシル | 政策・制度・法令 | 26 | 3 | 0.0000 |
+| 30 | 収蔵庫 | 語 | 26 | 1 | 0.0000 |
 
 ## 話題を橋渡ししているノード（媒介中心性 上位）
 
@@ -59,17 +59,17 @@
 | 2 | 自治体職員向け | 0.0003 | 6 |
 | 3 | YouTube | 0.0003 | 18 |
 | 4 | 配信 | 0.0002 | 21 |
-| 5 | アーツカウンシル東京 | 0.0002 | 29 |
-| 6 | 習志野文化ホール | 0.0002 | 12 |
-| 7 | 社名入り腕章 | 0.0002 | 4 |
-| 8 | 閣議決定 | 0.0002 | 17 |
-| 9 | 浸水 | 0.0002 | 5 |
-| 10 | 派遣参加者 | 0.0002 | 5 |
-| 11 | 宗教法人 | 0.0002 | 34 |
-| 12 | 自律的 | 0.0001 | 9 |
-| 13 | 千葉 | 0.0001 | 19 |
-| 14 | 売買 | 0.0001 | 21 |
-| 15 | テリー伊藤さん | 0.0001 | 8 |
+| 5 | 閣議決定 | 0.0002 | 17 |
+| 6 | 松江市 | 0.0002 | 12 |
+| 7 | アーツカウンシル東京 | 0.0002 | 29 |
+| 8 | 自律的 | 0.0002 | 9 |
+| 9 | 習志野文化ホール | 0.0002 | 12 |
+| 10 | 社名入り腕章 | 0.0002 | 4 |
+| 11 | 浸水 | 0.0002 | 5 |
+| 12 | 派遣参加者 | 0.0002 | 5 |
+| 13 | 納付 | 0.0001 | 11 |
+| 14 | 宗教法人 | 0.0001 | 34 |
+| 15 | 千葉 | 0.0001 | 19 |
 
 ## 結びつきの強いペア（NPMI 上位）
 
@@ -78,7 +78,7 @@
 | 1 | 判断力 — 思考力 | 1.000 | 20 | 1.000 |
 | 2 | アートマネージメント人材等 — 海外派遣プログラム | 1.000 | 17 | 1.000 |
 | 3 | 録画 — 録音 | 1.000 | 11 | 1.000 |
-| 4 | 東京芸術文化創造 — 発信助成 | 1.000 | 9 | 1.000 |
+| 4 | 東京芸術文化創造 — 発信助成 | 1.000 | 10 | 1.000 |
 | 5 | サポート助成 — 東京芸術文化鑑賞 | 1.000 | 9 | 1.000 |
 | 6 | 修理負担増 — 物価高 | 1.000 | 8 | 1.000 |
 | 7 | 修理負担増 — 返礼品なし | 1.000 | 8 | 1.000 |
@@ -112,26 +112,26 @@
 
 | # | ペア | surprise | 直近NPMI | 以前NPMI | 新規 |
 |---:|---|---:|---:|---:|:--:|
-| 1 | 宗教法人格 — 普及啓発 | +0.951 | 0.951 | 0.000 | ★ |
-| 2 | 不正利用防止 — 普及啓発 | +0.943 | 0.943 | 0.000 | ★ |
-| 3 | 回テーマ展示 — 収蔵資料展 | +0.943 | 0.943 | 0.000 | ★ |
-| 4 | 同時開催 — 回テーマ展示 | +0.932 | 0.932 | 0.000 | ★ |
-| 5 | 宗教法人格 — 不正利用防止 | +0.897 | 0.897 | 0.000 | ★ |
-| 6 | 同時開催 — 収蔵資料展 | +0.879 | 0.879 | 0.000 | ★ |
-| 7 | 輝かしい — 土地 | +0.241 | 1.000 | 0.759 |  |
-| 8 | 名人小林礫斎 — 二人 | +0.228 | 1.000 | 0.772 |  |
-| 9 | 驚異 — 土地 | +0.199 | 1.000 | 0.801 |  |
-| 10 | 中田 — 二人 | +0.199 | 1.000 | 0.801 |  |
-| 11 | 収蔵ミニチュア展 — 二人 | +0.174 | 1.000 | 0.826 |  |
-| 12 | 理由 — 職員 | +0.140 | 1.000 | 0.860 |  |
-| 13 | 納付 — 松江市 | +0.125 | 1.000 | 0.875 |  |
-| 14 | 消費税 — 松江市 | +0.118 | 1.000 | 0.882 |  |
-| 15 | 相談窓口 — 職員 | +0.095 | 1.000 | 0.905 |  |
-| 16 | 相談窓口 — 理由 | +0.091 | 1.000 | 0.909 |  |
-| 17 | 障害 — 職員 | +0.090 | 1.000 | 0.910 |  |
-| 18 | 障害 — 理由 | +0.087 | 1.000 | 0.913 |  |
-| 19 | 差別 — 職員 | +0.076 | 1.000 | 0.923 |  |
-| 20 | 解消 — 職員 | +0.076 | 1.000 | 0.923 |  |
+| 1 | 公民館指定管理料 — 円余 | +1.000 | 1.000 | 0.000 | ★ |
+| 2 | 公民館指定管理料 — 補正予算案 | +1.000 | 1.000 | 0.000 | ★ |
+| 3 | 円余 — 補正予算案 | +1.000 | 1.000 | 0.000 | ★ |
+| 4 | 宗教法人格 — 普及啓発 | +0.951 | 0.951 | 0.000 | ★ |
+| 5 | 不正利用防止 — 普及啓発 | +0.943 | 0.943 | 0.000 | ★ |
+| 6 | 回テーマ展示 — 収蔵資料展 | +0.943 | 0.943 | 0.000 | ★ |
+| 7 | 同時開催 — 回テーマ展示 | +0.932 | 0.932 | 0.000 | ★ |
+| 8 | 補正予算案 — 松江市 | +0.932 | 0.932 | 0.000 | ★ |
+| 9 | 宗教法人格 — 不正利用防止 | +0.897 | 0.897 | 0.000 | ★ |
+| 10 | 同時開催 — 収蔵資料展 | +0.879 | 0.879 | 0.000 | ★ |
+| 11 | 名人小林礫斎 — 二人 | +0.228 | 1.000 | 0.772 |  |
+| 12 | 中田 — 二人 | +0.199 | 1.000 | 0.801 |  |
+| 13 | 収蔵ミニチュア展 — 二人 | +0.174 | 1.000 | 0.826 |  |
+| 14 | 公民館指定管理料 — 松江市 | +0.164 | 0.932 | 0.768 |  |
+| 15 | 円余 — 松江市 | +0.164 | 0.932 | 0.768 |  |
+| 16 | 理由 — 職員 | +0.140 | 1.000 | 0.860 |  |
+| 17 | 厳島神社登録 — 広島 | +0.129 | 0.870 | 0.741 |  |
+| 18 | 相談窓口 — 職員 | +0.094 | 1.000 | 0.906 |  |
+| 19 | 相談窓口 — 理由 | +0.091 | 1.000 | 0.909 |  |
+| 20 | 障害 — 職員 | +0.090 | 1.000 | 0.910 |  |
 
 ## 文化施設・政策と結びついている語
 
@@ -145,44 +145,45 @@
 - **東京文化会館**（文化施設, 出現28文）: 殿堂(0.80), バレエ公演(0.77), 年休館(0.76)
 - **劇場法**（政策・制度・法令, 出現5文）: 公開シンポジウム(0.87), 齎す(0.77)
 - **九州国立博物館**（文化施設, 出現8文）: 面白い(0.81), トーク(0.74)
+- **著作権法**（政策・制度・法令, 出現68文）: 改正案(0.76)
 
 ## 話題のかたまり（Louvain コミュニティ）
 
 - **クラスタ 0**（17語）: YouTube、配信、報道関係者、方向け、ウェブ会議、模様、ライブ、講演資料、講演映像、無料配布中、tver、見逃す
-- **クラスタ 1**（13語）: 自治体職員向け、派遣参加者、札幌、文化事業、官民連携、鳥取、海外派遣プログラム、アートマネージメント人材等、公募開始、無理、パートナーシップ、民間
-- **クラスタ 2**（12語）: 島根県松江市、納付、消費税、納付発覚、年以上未申告、円申告、未申告、市内、未納、松江市、申告漏れ、努める
+- **クラスタ 1**（15語）: 納付、島根県松江市、消費税、納付発覚、年以上未申告、円申告、未申告、市内、未納、松江市、申告漏れ、努める
+- **クラスタ 2**（13語）: 自治体職員向け、派遣参加者、札幌、文化事業、官民連携、鳥取、海外派遣プログラム、アートマネージメント人材等、公募開始、無理、パートナーシップ、民間
+- **クラスタ 4**（12語）: 自律的、集団、繋がり合う、学び合い、フロンティア、運営モデル、持続的、ファンドレイジング、国際シンポジウム、継続的、協働、仕組み
 - **クラスタ 3**（12語）: 雨漏り、計画断念、客席、暫定利用、習志野文化ホール、休館中、千葉、鋸山、認定審査、結論、浸水、習志野市
-- **クラスタ 4**（11語）: 自律的、集団、繋がり合う、学び合い、フロンティア、運営モデル、持続的、ファンドレイジング、継続的、協働、仕組み
-- **クラスタ 5**（11語）: 脱税、マネロン、売買、不正利用、宗教法人、恐れ、違法行為、悪用、ネット、関文科相、勧誘
+- **クラスタ 5**（12語）: 配分、BGM、歌手、閣議決定、楽曲使用料、歌手ら、還元、BGM使用料、使用料、改正案、権利創設、著作権法
+- **クラスタ 6**（11語）: マネロン、脱税、売買、違法行為、悪用、不正利用、宗教法人、恐れ、ネット、関文科相、勧誘
 - **クラスタ 7**（11語）: テリー伊藤さん、石川県、大使、委嘱、奈良宗久さん、井上あずみさん、住む、金沢、交付式、任命、小松辰雄さん
-- **クラスタ 6**（11語）: 配分、BGM、歌手、閣議決定、楽曲使用料、歌手ら、還元、BGM使用料、使用料、権利創設、改正案
 - **クラスタ 9**（9語）: 採択先、文化芸術活動基盤、強化基金、コンテンツ制作、専門人材育成、クリエーター支援基金、確保等、中核、年度補正予算事業
 - **クラスタ 8**（9語）: 辞任、謝罪、年内国内公演、ピアニスト反田恭平氏、奈良県文化政策顧問、収益、反田恭平被告、寄付、ピアニスト
 
 ## 最近の記事
 
-新しい順に20件（全5392件は `articles.html` / `articles.csv`）。
+新しい順に20件（全5434件は `articles.html` / `articles.csv`）。
 
+- [世界遺産保存へ課題共有 国内22自治体、広島でサミット 石見銀山遺跡を抱える大田市など、取り組み紹介](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ueTZyU0RraDlCSWVDclFfaGRrN0syQmRyRGNvZW9KUUlCNmFJS3lMNlhLX1hkZVd4U0RtMWFsOGZkRnphSW5WVUVKQVoxM2hqRjBFR3dVQ0REMzA?oc=5)<br>　2026-11-29 / 山陰中央新報デジタル
+- [高知:絵金作品未来につなぐ 香南でシンポ 文化財修理の意義語る :地域ニュース](https://news.google.com/rss/articles/CBMicEFVX3lxTE82MEdCaHc1YVpSbVlrcWFHd0x5N0xWbGdoeElqRTRMZ252UExSY1RucEd0QllqUnR0Z2tGdzlLTFZjRUhBWDd2THVIYzdwWTBtN0VpZjFZSElteTVEU2c5TjdFTGRpSUlqWUM0M1J3UDA?oc=5)<br>　2026-11-28 / 読売新聞
+- [松江市 公民館指定管理料の消費税納付に3億3500万円余を補正予算案に計上(TSKさんいん中央テレビ)](https://news.google.com/rss/articles/CBMijgFBVV95cUxObUEtcFhOM0JlOHVrTGVrS0hsOF96RmFVVUhoNFg4QVgyMGdsQUpiSTBwa01VWVhHNXhxSEtHeksxcDNrQlZfd3dZYW1LMEViWG43YVpSamtZdUl5cDRRd1NjSzRiOGFhajZncUdpTTEzTVlHaTZpQ1hvYXM1ZWlVd2VuVERYLU42cnhSY0R3?oc=5)<br>　2026-11-28 / Yahoo!ニュース
+- [松江市 公民館指定管理料の消費税納付に3億3500万円余を補正予算案に計上](https://news.google.com/rss/articles/CBMib0FVX3lxTE5YSlpTdzRDSnZ0Q2NYOFNxWW9Iak9uRGdmWFFGMlNSR3lHM1ZGQ2hyQVQxT1BYV3pIQ0N1dmRhWlVGNGxHV3pyRVhCNFNsUW5CdzBDY1NuVDZuYVBCWmlpTXFNcVZCVUV6V2lDczFUUQ?oc=5)<br>　2026-11-28 / Excite エキサイト
 - [日本の書道が国内24件目の無形文化遺産へ AI時代に再評価される手書きの魅力 530万人から3分の1に減った愛好者と「書く楽しさ」の現在地](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JOFFwdV94aFpfX19ONnp4d0ZSYmN2eUxKdzBpVEoyRjZ1Z3ZfRUUxMVR1S0pMSHhuY1ZJeFplRW8tSDBwaml4VVVRMGJ4dGdpcmNTaTRrZUoxOEFlWmhGOUQwUDgwVVRsMXd5SE9RUdIBdEFVX3lxTFB2Rzgwa3VVaDZUM0pBUWwzTHZKMkpHcEc0QkRzdXRSQy1POFI1bXVpcHE0VFc3Q0ItRkdjajJQWVhPMk1yZjZsLXlBdFVGSWQxa2ZLSVZjOE9vVi1WS3RHR3lFdk5GMi12N3hhOVdGVmVOYVNa?oc=5)<br>　2026-11-28 / dメニューニュース
+- [広島市で開かれた「第13回世界遺産サミット」=28日午後 - 広島市で世界遺産サミット 保存巡る課題を議論 - 写真・画像(1/1)](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tUF81YXNJWGs3Y3BpakllM1g5eXJBeE1SbHJ0bWNFVF9COVk3VGZac0RqYWlBNDhUM3l4ZVIxdUdva3hZRlhXNmN6MGNKbk9XNTdCUDd1TQ?oc=5)<br>　2026-11-28 / 西日本新聞me
+- [広島市で世界遺産サミット 保存巡る課題を議論 | | 全国のニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE40NXBVMmZad3p3OFBXam44ZENDelMyOFY1YmRPX001ME9sWTVCdkVaczBRQUk4cTRmQWttdEd4YlhENHVGVl9yckNvMDhpc2JLSHRFNEV3?oc=5)<br>　2026-11-28 / 佐賀新聞
+- [広島市で世界遺産サミット 保存巡る課題を議論](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oOU1Uczg4RnppZklCYmNhZi1BOEJzZWVsTElFRVBSLXpzY0hKem9Ra1hRQTFKQjdobHpRdGlDYkVoNkFteUVncmh6ZGxGLUhJ?oc=5)<br>　2026-11-28 / 日本海新聞
+- [広島市で世界遺産サミット](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jN3QzVTM1ZFhNOTVsY0h4RGM3czBkMThXQ3pZSDJCUzhfVG5RT2JTQURodnNtVUNidVdqdHMyeXR6V2s2NmlLRG5VeHBfc2NSeE91b3dscmFCOWZMRnc?oc=5)<br>　2026-11-28 / 下野新聞社
+- [少子高齢化、人口減対策にも...高知県の文化政策のこれからとは?「文化政策ラウンドテーブル高知」設立1周年記念シンポ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE4yd0psODdjTk9YME5DQmV6WEZlNlB0VEtLd181MmxQcF8ySjVLaFAzQzFIMVoteVBGZXJkVG5hdG9YcWFUaUZuVDlFdlpoV21CNjNYUnpCb1dqbWxQTWFB?oc=5)<br>　2026-11-28 / 高知新聞
+- [小劇場の舞台を全国に。劇団ノーティーボーイズと劇団狼少年を連携劇団に採択](https://news.google.com/rss/articles/CBMiakFVX3lxTE5WRkNWQlFVcm9kNks0b1BsVXV4eVp1QTlabHg2QS1Nc25QeG05c2dUNWo3U09KWG56UmdPOVFZTzRFT3MySlNpaS1aWUFQMW9CLVpxUUF1dzMwNGliektZQ01rcGxuM3k1anc?oc=5)<br>　2026-11-28 / PR TIMES
 - [国立アイヌ民族博物館第11回テーマ展示「収蔵資料展 イコロ−4(イイェエイネプ)−」](https://news.google.com/rss/articles/CBMigAFBVV95cUxOdy0tYXRVUUg5S21ZcG5vLW1HZ0V4Tk0tVDlJSzBTb29UN3JzSXE4UGVzNmgyOWpfSjZYaFRVNFY0aXpyb2tEUnd2dWRqZjAzaGVjdG50QWNPWXdrVUJTeTRqZFlXV20weEd3czRYbFJHZnpIQmZCTlF6LWp6ZWEwbdIBhgFBVV95cUxPX0pfbl9tR3B0TjI5MGU2VmlPVHFyd2lyR3lXZzdLNUJocXFKVVdEZFl1WFZac21CaGxXYWdDckNSWFB4MHdFeHB3Q1p4amF5S25yTVdnejE0N193TFZWckRadWw2RkxtY1ZjenBJY29JTExRRU9NVDg1Rm9kdGMzcUVKYmdwZw?oc=5)<br>　2026-11-28 / dメニューニュース
-- [龍が「お寺の売買」に待った!「極主夫道」と文化庁、異色コラボ(毎日新聞)](https://news.google.com/rss/articles/CBMif0FVX3lxTE5wbFlZYXV3V29jZkN4VTVMLVozSEZLSll6Zm9lNG5LalZFS2lDWWdLX0JsekxMMVdrMVdXczhoVHE4eFUtZ1dOa3JSWVQ1M0ZvT0hMemZzbHMtMUlmMEdYY2Z5NE41N3gwSmNpWFdjb3IzVi14Rl9zbkhXNkJUaGM?oc=5)<br>　2026-11-27 / Yahoo!ニュース
-- [龍が「お寺の売買」に待った!「極主夫道」と文化庁、異色コラボ](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MS29vTUNoU0s0bW1oTWpBaGI4UUk2Z0hITGJReVB4Y1M5Q3M2UnEycS0yVUZZd1RHYUxNRXNhaGhXWDhIVWF5YXlTVWp2MEV6bVJnT0ludzdlZXByWjY0bUU3a01qX3VI?oc=5)<br>　2026-11-27 / 毎日新聞
-- [高性能AIに安全確保義務、命令違反には罰則 AI法改正案概要](https://news.google.com/rss/articles/CBMilgFBVV95cUxObjF6Qy1lVE0yTzNQYlo2bjVwdHBMcmdKbC1INVpXbjlYUi0xOFVzZW1PUHZVRzV0NlFhak0wYjN4VnRnQV9mRnphbWF2WUpzTzJ1ZWVBZ2NJMERTTU96eXZXSzFFZ0doOVVQcXN4QTBaNEpuZlVoUnBYTUdxU05VWnpKLXdPeF9EbnpRUUhUQ0Rxdlo1blHSAZsBQVVfeXFMTVl0UDFhM05vNG9tU1QzdFI3cWoyYkEyUFF1NDJ2U3U2UHQzQlphcGtBNGJDQTI5WnItTGhyb1BtdlpuYkNNWDFrVEtfN0lDZG9rY0c3cVU0Y29Lel9COUxTZlRJYWJDamE4UlhxZWJoRTZBbHloYUpNVFg1WTlfeVlaVjFqZV93aEo0NlB4MjhjeGg3U004S2hNMG8?oc=5)<br>　2026-11-27 / dメニューニュース
-- [野球殿堂博物館 12月12日から「2026年度 新収蔵品展」開催 イチロー氏銅像のレプリカ像など展示 (スポニチアネックス)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTHdoOWxHSUJFWWNFcWlsMi0tVmdtLVJsa2RVWmgxV1FhYlV1a2I0T3U3UC03amhKU1hFWm1IYmZuN3Z3ek12Um9hbVJyckhzcE1pZ04wRlNXTHRuNzJEUjZoZXdQUldyZ0JoWGt0cE1aRnd2QVhkNFFFcXFTV2wxNXI3NVFSSnRZSWQyN3lB?oc=5)<br>　2026-11-27 / Yahoo!ニュース
-- [野球殿堂博物館 12月12日から「2026年度 新収蔵品展」開催 イチロー氏銅像のレプリカ像など展示](https://news.google.com/rss/articles/CBMijgFBVV95cUxNWTRxTUVOaXZSQUpPc1ZVS0FJVXBCZmdLOHNTQVhVWEd1MmF6aWtpYVNTMTVPSmc0bm1UeUZwOUlJcGwwRVE5NzRFVHlrWWdvakVjNGctSFZwUjlsTFFtUXV5OVlzdjZQT0pkOVA5VzVVbVdZaktHX2lOdGkyWVJ3RXRZU2hHbXdzQlY1LW5B0gGTAUFVX3lxTE5PMHNpQWZucV83QjdDQi1uT3Q3M2hCNEI5Z0JGUURCTjk3Q2FFVnBDM1JlbWFnX1VFMWJNX3NVRXVjTW03S1kydFJ2VmhzbjI5UTRkSHRvRVNHNEVsLTRsSTBmeUVaa1UyeDU0aE9VcUtvVXVBQmtKbVA4ZEFfVDUzbEhnWVB4MlJZN1NjcWx0RnY0Yw?oc=5)<br>　2026-11-27 / dメニューニュース
-- [表面保護や風化抑制 文化財保存での位置付け解説 石造物のコケ 写真、パネルで 橿考研アトリウム展 2027年1月26日まで - 奈良県橿原市(奈良新聞デジタル)](https://news.google.com/rss/articles/CBMijgFBVV95cUxNOTRXYkp6cURja20tWVBQdmpKb3lsRFl0Nlhhd3dLcWFqZWNEOHI3eXJsMllfb2R5SEZ3cFZUczhyZ2dFMHJxYzAxSzgxU3NtbkphS1FtZU8yV29Na2YzZTktYUtvWGNfaUhHcGJnMjFKNzh5Rm9wRTRGaVZrLVhXZ2dRb3poNDIwSmdqcUN3?oc=5)<br>　2026-11-27 / Yahoo!ニュース
-- [表面保護や風化抑制 文化財保存での位置付け解説 石造物のコケ 写真、パネルで 橿考研アトリウム展 2027年1月26日まで - 奈良県橿原市](https://news.google.com/rss/articles/CBMiX0FVX3lxTE11VDVQUjFBM1ljTkJleVk1UkpRSDZKMlFsNW9qUkxhcGR3RWJhbERKM2dLcG8tRGdySmRKNXU5RXpCMDloVkIycHlrUi1RUEJISVBxVGpFUUdWSUN6QThJ?oc=5)<br>　2026-11-27 / 奈良新聞
-- [笑い飯・哲夫氏と考古学者・来村氏が「二つの世界遺産」を語る 羽曳野市×四天王寺大学 公開シンポジウム開催](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ZcTdJSWlKdGphdjJ0NVh0dE5VQllZdjkwNmJiRnNQUlFRMFBUQ1E0VWxZbFRJTm9EODAtRHRSbmFLQlBpU3ZnUmdkUHM2Zw?oc=5)<br>　2026-11-27 / アットプレス
-- [神道の瞑想方法体験 観光局と進める巡礼型文化観光のプログラムに検討―熱海](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUSTE0cnFDendPY0NNS2dRcEZQVWdiSmVCY1g3WXpjOGFxZ1RENHFLdmhYLXFFNnlIUlhGUGNrSENWdU1rS0ktLVVnMmVlZ25kY0d2VFRmYVpkdw?oc=5)<br>　2026-11-27 / 伊豆新聞デジタル
-- [熊本県子ども劇場連絡会に助成金を交付 JT熊本支店 NPO助成事業として122万円](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTGNCU3Jkc1NDNHZLaWFZcE4wM1BuUkp6NWhvYUh0WEU3Q0JxTVVEdXkxdHZlT1lRNXNiVFB0d3EtRDg4Zlh2dktNZHA5bHNmR3dNMWZDOHpSSHE2OWtzTklRdDZ3YjRpc215bjJpcGhXLUNxY3VDMndZMnlwdEIxcFZ1N294QW0tdHViUWNHb0RySUMwakt1Sm9jdXFfNlJDSXdZUGRiZXF0LUE4b1JneklJZVM?oc=5)<br>　2026-11-27 / くまもと経済
-- [新収蔵ミニチュア展 名人小林礫斎を支えた二人の中田](https://news.google.com/rss/articles/CBMib0FVX3lxTFBjbEVjMlhlR0tXSElTT0U5TjRZLW5iZGc3MTFCSElXMHQtOVptbDVJMGdhQXNNMUpFdEJHNTI3bEg0WHZlY3RvSmhoY0x4cUxyRjBiVTRpdnJidW5aX2tCR0JGZnVlejFfWkUwWTdMaw?oc=5)<br>　2026-11-27 / デザイン情報サイト[JDN]
-- [天龍村で伝統保存食「柚餅子」作り 文化庁「100年フード」に選定、継承へ作業](https://news.google.com/rss/articles/CBMicEFVX3lxTFB6TWVnUnNhTG1vanRiVVlta1VNY016Rlk3RTd2WVdhYi1GMWlwQ004ejVDYy0tbTFsRGZMcXRVQkJweTlxV2NiNVR4SzdFUHFZd19DNUpnaXVuT0R0UlZzUE9yalR3NDVwT1ptTlRXUWg?oc=5)<br>　2026-11-27 / 信濃毎日新聞デジタル
-- [地区センター化の計画説明 市当局が市議会全員協議会で](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlSFlDV3ZOWGpkZmZqNTNHNVhuQ1FFTmljTTdMblhhTlBUNDMzZkNSVld1SkFfT1dFLVhjVlU2ZldHcHlCTE8zaW5uazZpU0IzTUhDaVNB?oc=5)<br>　2026-11-27 / 東海新報
-- [千葉や北陸の大雨、激甚災害指定 復旧事業の補助拡充](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9Od2dSV1lkNmk2TkF6T2ttYVBrdFpqMGt0SjVwU2QxUTg5elB0N3Y3OUltcGtUelAtUDBrdEh6THVLU3VzYUJ2UjcyNW1SQQ?oc=5)<br>　2026-11-27 / NEWSjp
-- [千年続くペー族の絞り染め、文化観光の活力に 中国雲南省](https://news.google.com/rss/articles/CBMibkFVX3lxTFBWUXRialdyd3l6aXdmbDl5b0czbTRxa0FWZlpDT2tVMXB1OUpqdHpaM3BXMTMxMGVHWU5sTHRTSVh6TFR6eXdUN0o3d3MwV1dCMzFkRkR0MXB5bkFXQTlSSENhYTRrYVRzSmNFMzdR?oc=5)<br>　2026-11-27 / au Webポータル
-- [令和9年度地域文化財総合活用推進事業(地域伝統行事・民俗芸能等)【文化芸術振興費補助金】のご案内](https://news.google.com/rss/articles/CBMifEFVX3lxTFBmaGdyb0FhQ1ZzS2ZuUFRKc1RETGlDM3RRTWNGQXFlQ1NBN1JFNEFXWjliR1ptWkJPcU9ZaThPbHpCcjMzZXFOWEFTRXByN0ZpMnM3dXlWbUpzbVJ3LUlFNmlIdUlkX1BJdGFUd0Ryd2NVay1tZ25mYzZyWWg?oc=5)<br>　2026-11-27 / 三豊市
-- [京都市左京区で「国宝」修理の技術継承を考えるシンポ開催へ 文化庁調査官ら登壇](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SU1NHNHZiZE5NTnpzLUt5bGtlNzllNjdmUmxScW1NYXphQW5zS29ZdmoweWhjdUtLZmkyWC16U1JZcktub3JMUUJiNW1ucEU4TDhCM3UxZy0?oc=5)<br>　2026-11-27 / 京都新聞デジタル
-- [中国、磁器の都「景徳鎮」に若者集まる 人気の移住先、7月に世界遺産登録](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1JdGVLdUJIRzVLa0pEMHRHTHdBZVFxWU0xaWpIVThLZWJXNHB6RE9aSndvc28yYTU4eXZOTWdVZ2hSSXk4bVE0NmdFWFJ1R0xJOFdUeTFCNmE0WVFwN1E?oc=5)<br>　2026-11-27 / 沖縄タイムス社
+- [商業高校の生徒がビジネス学ぶ 大規模な販売実習「松商だんだんフェスタ」(島根・松江市)](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMHZEcHJoNlo0Yl9PbWtpbVdyQzVFa1dzOHV1eEJmQVkwSEhaUzBQRUs5Nm5jQS1xQWJwTGdBdGMwWEFaUl9Tb0J3ejRBWUZfUVhPZDd6cURjYUQwM0wzSEpqVkw3Q0lnSzkyaG5sSllFbDQ3cGRCdXhvSkxhakU2Q2RwOHFHZFRHdUdMTzlOMHlYdFdlMlFMVG9vcGRSOHBPNENSWHpselBtNTRSYUlzbkk5RjlrQ2xXSUV1Yms1b00tYUVlT2ExVFp0RHZwazhEV1Zyd2p0eHTSAYgBQVVfeXFMUC0zS3RNQ1RFZWZhZm13V05kZXFmeDNOMURRQ2p5aVZJR3JEbHBPNnYzZkhzMnctaGd3SFQ1d0JxazZEdHNGenJhaHpsWDVzNmdJaEtmUkd1dGZzdTV3alduVWtFZkd6ckhMNVIzSDB6SHRORWFTOHZ0clo4TEhLUlNBVXA3aXdNWQ?oc=5)<br>　2026-11-28 / dメニューニュース
+- [原爆ドーム・厳島神社登録30周年 世界遺産の意義語る サミット 広島 /広島](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MbG5tcUhmeGdxZnFPc0tBZDN2V1NnZFVWaHNvNTFRZnlNQVdFeldsRTZwWmlrVmlhcEFDY1A2UEpLMnk4SlQ0XzNoa09RaVFScjBqYTZrSFJkcVM2Z0I4bVRMQ0hzdnF1?oc=5)<br>　2026-11-28 / 毎日新聞
+- [原爆ドーム・厳島神社 世界遺産登録30周年記念イベント(2026年11月28日掲載)|広テレ!NEWS NNN](https://news.google.com/rss/articles/CBMihwFBVV95cUxPNFc3UEVxR1htMlJxZ0d4UjE4emhTS1ZPVUszS1BadnE5R1pwUVpWbnVtSC1XRWdYLWROVzBGMmtKam1NcThuZ1BNcUJiVEhCV0JjN1RtQ0VzVFFkbDVDWEEzYTFLR0szazU5Zm1GMXNSSVZ6U05zTTNDcGZrRHo3aTl5MWkyQWs?oc=5)<br>　2026-11-28 / 日テレNEWS NNN
+- [原爆ドーム・厳島神社 世界遺産登録30周年記念イベント (広島テレビ ニュース)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQNll3eHdZZWNWNFhSdjNTb0YxZzlCUzdDMnEwVDJuS241MndobHBRVXFhMTJ4b3ZFekM1czluTDFZU2RlLXVmaU91YXJlYjJNMXhFYXEzcGtpT1BpdkhvQkdjMmZ4NTJXMy1wT2RGQnJPcG9wU3B6TmFHQUhYTF9YV2tId0xFYWV6Q3lSeDdn?oc=5)<br>　2026-11-28 / Yahoo!ニュース
+- [世界遺産登録、新たなスタートに かんだい明日香まほろば講座50回 [奈良県]](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uUTU4WllwSXRjclN5Z0ZzbVJQLTNKVGR0cmlScUsweU1oY3hBT3BvUnotTWNzYmRiVHNNVS1jYnNITVQ3R25mUmZ3RTJVZm9fUmZIeXZlQjhMQXpRVUZDcVVmMk9JZzg?oc=5)<br>　2026-11-28 / 朝日新聞
+- [フランスにおけるオック・エオ・バ遺跡の世界遺産登録に向けた推薦活動を推進する。](https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1ZnY1MtbDdkVzRtT0dHRXpHSld1NmRDZkVEYUs0RjlJNVgwUlczLVJPMkREa2k0ZFhxaTlMN3J3Mk5QbDZFallkRTVabXgwYlIydXZwTGVfWkpxdUIxc3ZLU1VPWGZtMXBOY0gxZTgzczhaclRzN3MySlVDM2dlRTl5LVlXVmk5WkViSUl1TGNJY2tSSlVrMnJ3dXNuSlpySGtraUhQZw?oc=5)<br>　2026-11-28 / Vietnam.vn
+- [イモトアヤコさんも登壇 原爆ドームと厳島神社の世界遺産登録30年「世界遺産サミット」28日・広島市(テレビ新広島)](https://news.google.com/rss/articles/CBMif0FVX3lxTE1PR005ZDVyT1BxYUg5RU1yQmU4VTNnMnplZVlNb21DVTktdTVqbUNteGJoNXhfOU9zVkpMbUgxZkVaWlFWbVI2QTJhUXMtXzczcUhfd2hiM3Y3UTRGNEttSHBwZ0s1WWFNYVVsbUpySGx4SFluWnFOR3E4Ti1DN28?oc=5)<br>　2026-11-28 / Yahoo!ニュース
+- [【続報】出雲の死亡事故 運転手は「無免許」大阪の20歳男逮捕「身代わり」の男も「犯人隠避」疑いで逮捕](https://news.google.com/rss/articles/CBMigwFBVV95cUxNLUVfRlAzd2ZrY1diOGhWaWNXQWJYbDFtVlRKSkxIOWkzamhYWkxIV3VqOVZDS1RfZXBhLWxqal9PcUdRV2dicTNhWWNGNEFOdTI3YlJJMkc4ZTF0UnhDZHdmY0QzdDdLLUlqcjNLRXlqYmQzQ0R0MDl1Z0ZaZG1TV3hYUdIBiAFBVV95cUxPbjZGMGdMOFdvTl9DRVhDMjZiVkUtSjAxYllxWGNSU0xDUkFKbXd2aGJ1cUY4Nk14ZFdkY3JoWGtmS3dHTDlmbjlQcm5yeFh0YlpvZG9ZMlhvMFE2R21FR0FYZ1NQWkc1ZFFOZkY2aGVka19rMlJ5QjR0ZVNTenpkVFZjcVF0TzdB?oc=5)<br>　2026-11-28 / dメニューニュース
 
 ---
 

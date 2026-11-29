@@ -1,0 +1,12 @@
+---
+title: "商業高校の生徒がビジネス学ぶ 大規模な販売実習「松商だんだんフェスタ」(島根・松江市)"
+date: 2026-11-28
+source: "dメニューニュース"
+url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMHZEcHJoNlo0Yl9PbWtpbVdyQzVFa1dzOHV1eEJmQVkwSEhaUzBQRUs5Nm5jQS1xQWJwTGdBdGMwWEFaUl9Tb0J3ejRBWUZfUVhPZDd6cURjYUQwM0wzSEpqVkw3Q0lnSzkyaG5sSllFbDQ3cGRCdXhvSkxhakU2Q2RwOHFHZFRHdUdMTzlOMHlYdFdlMlFMVG9vcGRSOHBPNENSWHpselBtNTRSYUlzbkk5RjlrQ2xXSUV1Yms1b00tYUVlT2ExVFp0RHZwazhEV1Zyd2p0eHTSAYgBQVVfeXFMUC0zS3RNQ1RFZWZhZm13V05kZXFmeDNOMURRQ2p5aVZJR3JEbHBPNnYzZkhzMnctaGd3SFQ1d0JxazZEdHNGenJhaHpsWDVzNmdJaEtmUkd1dGZzdTV3alduVWtFZkd6ckhMNVIzSDB6SHRORWFTOHZ0clo4TEhLUlNBVXA3aXdNWQ?oc=5"
+collected_by: gnews_shakai_kyoiku
+tier: secondary
+lang: ja
+country: JP
+---
+
+商業高校の生徒がビジネス学ぶ 大規模な販売実習「松商だんだんフェスタ」(島根・松江市)。
