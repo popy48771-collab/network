@@ -1,0 +1,12 @@
+---
+title: "研究アソシエイト事業公開研究会#02"
+date: 2026-11-30
+source: "dメニューニュース"
+url: "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY2ItOWxJek5USTdPZVkyc2JtTTMzTks3MEdvdktpVDRMQ2N6YUYxUU9IeE1kWVBCN0FhWmxqdHdrb21GLW83eTB0VkVpR2RhbDdHQ0QyOXBqLWlVbGZXbFhtWjRTMFNseVpuSzFiUGoyS3JhSE82aDZRcE5XbU5zatIBhgFBVV95cUxNaHppeVVKdEcwOHROR21jLWJlaGVGeWpuSzdQU3ZhR3BscXZWT0REbzlaaEtMSTFmVXdnTUtRdHF2d3VmU0h4dHl4WGp6MkJ4TUFkRFJqZzlIdV9ZN0ZWcUxWaEJ4UUdBU25feEdUSng0NldQMDgydEl3NF9IVmxiRUFSZ2dzdw?oc=5"
+collected_by: gnews_bunkaseisaku
+tier: secondary
+lang: ja
+country: JP
+---
+
+研究アソシエイト事業公開研究会#02。
