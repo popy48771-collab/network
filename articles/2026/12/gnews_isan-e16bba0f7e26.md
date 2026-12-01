@@ -1,0 +1,12 @@
+---
+title: "奈良墨の歴史と文化を次世代に、工房「錦光園」7代目の長野睦さん 書道が無形文化遺産に"
+date: 2026-12-01
+source: "Infoseek"
+url: "https://news.google.com/rss/articles/CBMigwFBVV95cUxONDhrWF9hSnZpVGVnQVM2dVU5M2JlRUV5ZjJkQkZ3V2gxYVMzaXBIOUNMZk84VkpJZ0QwLV8zbXZfbmZNTy1CMEluYkNFQ0dwRVV4QzFCQ2l3cjQ3ekNRdEMtckNoTkJ4d0ljWGdIVkZwTzgzOUt3cXNPaU15U0ZjdVk2Y9IBiAFBVV95cUxQVXdvLWgtYmpSandvOFV3ak9aX2NfRmNxclY0T1JIc2Z3LVJacFlBdzl4aE1acFpmOG5FcDBKU2YyQVZJQ2tpenpwN2pfZzFhMFphRUZnd2JYTzdpUHJaWDFPb1FiZkRWcWJlb1lkeUlnV2VNQ0pVV0tnbUVNZkJtQlNSaWxpNnUz?oc=5"
+collected_by: gnews_isan
+tier: secondary
+lang: ja
+country: JP
+---
+
+奈良墨の歴史と文化を次世代に、工房「錦光園」7代目の長野睦さん 書道が無形文化遺産に。

@@ -1,0 +1,12 @@
+---
+title: "日本の「書道」がユネスコ無形文化遺産に登録決定 | スマートニュース"
+date: 2026-12-01
+source: "SmartNews"
+url: "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNaHM2Qk80d2xNOWIzcTIwWVFPTjBjR1B6Z3FmcVBaQUltM0YzdWRBU0pDMFVUdXdZWGdDWFAwSmRkUlJtbWhXbVpad3Q4b3FIVW1hb3hGUXlzRWFtM2ZCNVFnbnNpUmt4VnQ3THdWc3BXd2N4STFtdEs5OXMyYmgtNXRNMy1RMjFzbEU0NHIxQmpWS2Z1Qk9XZ2t1RUZ3dnc0NnowRzZIM3ZuR1lQUXRaR2pQUWVzTWMzbkM1bmRBQktBNmxJZ1BfMmdUZGhXZnBESnB3TmFWcXFHdTg4RHI0TjdvWkc1ME1wMFM1T3NKN3VBWUxhVk9pWU1DdENSQU45ZHAwdzZkNXRJV29wcGFITE84VjFaYmVmejZUT1dtX3N6WUtvZTRGZkZXRFJZdlhVZWhka1FyeVZEQ21ycWRUQUVNbTBXeFlRUjRKRy00d0xkXy16V0pTYXRuOHlqNGNWUzJlYmVoTXlpdzVzSnRDaWVjb2RpUG8weWg5cnNITQ?oc=5"
+collected_by: gnews_isan
+tier: secondary
+lang: ja
+country: JP
+---
+
+日本の「書道」がユネスコ無形文化遺産に登録決定 | スマートニュース。

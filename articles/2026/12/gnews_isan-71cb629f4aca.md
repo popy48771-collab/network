@@ -1,0 +1,12 @@
+---
+title: "「書道」のユネスコ無形文化遺産登録が決定 「和食」や「伝統的酒造り」に続き24例目 書のまちづくり進める越前市「心育む文化」市長が喜びのコメント"
+date: 2026-12-01
+source: "福井テレビ"
+url: "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOM1JTMC0zUGhLWTc0YmxwWml0bVQ2eHFqaXRNNmlKbmtKM25BZ2J0VjNJMmtxLUhib0p4STRHSkZqMjdVTXQyV0owVHVwZkFtT182SzNSeXdqbDh5Vmp4dUc3RnhNRHZ1a2E1MV9vcmVxUTVmZjMxS3E3cG81OGFfZ2ZqOTIxRm1TbXhjQUlPRDZQeVYzYlBFNGRyUnkzbVZITFVrcnpCUnNOVDh2NExEUG8xUG15U1VXaUViTmtER0FNU1drdDczVWVVNFQyVUttV21xMGgzOTJ1d09wTDlleDNvNFRjWkl0UTFVYk44SGFwdWQ5eTJMQXlkbVhHOWpkeWRvblJ4NFpfaUU5WXJSWm54dU5vbmk5N0xZRUJ1VkNRZU4yN0ROczZyUU9zc0xhbHItS2lkUlFfckJRMHJQUHVsOEVWb0N2djJoNzExS3lWUUV1V2d3bQ?oc=5"
+collected_by: gnews_isan
+tier: secondary
+lang: ja
+country: JP
+---
+
+「書道」のユネスコ無形文化遺産登録が決定 「和食」や「伝統的酒造り」に続き24例目 書のまちづくり進める越前市「心育む文化」市長が喜びのコメント。
