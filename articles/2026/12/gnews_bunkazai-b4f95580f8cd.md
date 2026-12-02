@@ -1,0 +1,12 @@
+---
+title: "和歌山の「中村家住宅」「高野山大師協会」などの7件、国登録有形文化財に 文化審答申"
+date: 2026-12-02
+source: "Infoseek"
+url: "https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0tMbU5wMFMzOW5fMmRwRElScmRFWHlud192bm1FZXNtWElCRFBGbWo2U2l0eE5ZVmxjLTVwNjM2d2N0OWhudXRiRWFoM21PZGVVcnVwaWZ1alZaYXNlSjRWX2l2M3VZeFh3SXo3emdLei1hdGFZWk5vUnd0R3UydjVzQm1iSlY1aGVRMTBn0gGTAUFVX3lxTE1aVDQwanNrc2hUUkliV0F3c1VZRldPcnl3aHRScEU3aWFjaFJfTkJocURIeTVCeVh2Wm9zQ3lHUm54VXNldG1UVHNFTU9jaUkwM3hNTFRQQlNwMUhGQVlla0pFMDlpRjRlTldZZDl3SktSVENkUFh4MnczRjVpSmdUb1NHNHJYeW9TQ2piTUlDT0toWQ?oc=5"
+collected_by: gnews_bunkazai
+tier: secondary
+lang: ja
+country: JP
+---
+
+和歌山の「中村家住宅」「高野山大師協会」などの7件、国登録有形文化財に 文化審答申。

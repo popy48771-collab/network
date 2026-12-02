@@ -1,0 +1,12 @@
+---
+title: "CJ文化財団、設立20周年で支援した短編映画を特別上映"
+date: 2026-12-01
+source: "Chosunbiz"
+url: "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nVzU2VHFMek01c3JsRG5PT044RU5mZkdnYktvUzU2aV9PLTQ1ZHNPY3pEM283ajI4ekZyb0lzbkZsM0FEbnpfa1AyS2hMYzdPc1hZWXdtRGpWeXJaMkUtbG83bnNTUnkwSG1QQm1qTE1GX1FuLTNlY2JnYkxSVlnSAZMBQVVfeXFMT2swcVFWRXM5djAxVTh1aDhMcUNqRngzSUlsRkNVZWthSzhVd28wbTk2b1dMcUdOb1QwWVNjc1V0TlEyckJWZGYyN3FGYjd6b0R0LUM5akRhbmhVUm1kcWFoZE9LNDdQMThtbGJmS0lwWEFXNE5CQnVYWlFWLXBXWmV4Y1VYdUZ1bWZGY2NBbE1SOThz?oc=5"
+collected_by: gnews_artscouncil
+tier: secondary
+lang: ja
+country: JP
+---
+
+CJ文化財団、設立20周年で支援した短編映画を特別上映。

@@ -1,0 +1,12 @@
+---
+title: "半泥子の名品、収蔵品解説 津・石水博物館、ギャラリートーク 三重"
+date: 2026-11-22
+source: "伊勢新聞"
+url: "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNZmxUWUFBSXVZa0Z4TjVGM0REa01XUWtzNGdidHBVaGtXQzBINDJ4N0VGN2dnZ1prOWVTYmhHTWIzLTE3Y0NhRUgtZEpLdG43RlVJTHJkTTd3djVqSnZuVEU1S3dfNEhjbEI4eFo1T1pONHkxWlhIRmc5Uk5uVU9lejRLQlQ4ZFgtQTFzbnZRamlJZmlxakI5V0diemdKOUtpOE0tdlVDdXhfODRQMF84Z1hUejBELVZfcW4yMUlBLW1rVF8xMmVocjB2LThGaW93N04xSFAyN0pRLVZkU01JRmhDMjB0bTNUSDd3VDN0TW1EMDc2ZmFPWnhHX2NwS0Q2M3JsWDljb1lvOGg4bEk0ekxlNlhKRVBKSmdzWHBHcEMxWjJsM0JuYmJVN0ZFSGkwUzYtM05WMWZOb0tfSjRsakNxWGJMdVFKYnowWnZSdG1kbm9VLUYwRlhLZFE4Zw?oc=5"
+collected_by: gnews_hakubutsukan
+tier: secondary
+lang: ja
+country: JP
+---
+
+半泥子の名品、収蔵品解説 津・石水博物館、ギャラリートーク 三重。
