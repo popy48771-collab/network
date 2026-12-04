@@ -1,0 +1,12 @@
+---
+title: "旧新橋停車場 鉄道博物館収蔵資料展 開催"
+date: 2026-12-04
+source: "dメニューニュース"
+url: "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYeGZDRXFTSFY1OWo1MHptWjhpb0Q1eHpBVDJEZDlCMFlqZXo3MU03dHF5QkF1YUMxdFFoUWpMeFIzSktQdnZ2bk1QeXFleDJBSUxrSnM4TzdlMXNLOWxvbjNXTWtxaGVkdDIzZk5LNEt4aEFJdk9JSnoxbzhXZ9IBgwFBVV95cUxOemJ3YXBhMHM1NEttSzRLV20zTUR2NWpFdDBhaWd3TUpVXy1BSDkyTnVCcjhjcGVfTzFTOWlUTTVLX085Zl9QWTN2V25aQ1o4VVVFQ1NUZjhnR0tBcnlmWV9TcDdYTkRsaEhlSjc1STVicnNVdE9xby1oUlNRbTdYMmdNQQ?oc=5"
+collected_by: gnews_hakubutsukan
+tier: secondary
+lang: ja
+country: JP
+---
+
+旧新橋停車場 鉄道博物館収蔵資料展 開催。
