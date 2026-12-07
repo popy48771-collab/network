@@ -1,0 +1,12 @@
+---
+title: "2026年12月7日付、政府との間で締結された、2026年の文化観光産業の発展を評価し、2027年に実施すべき課題を定めた会議文書。"
+date: 2026-12-06
+source: "Vietnam.vn"
+url: "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUHhWcmJrMWFFc0pnU3dRejNiWmhoSnFQeWhDdDJQX2xYX29WQUlUWTFRNGNReFBrRXI0OG94RTBvOGw5cGNqVXhKUzN6ZmNEMmt4SEdmdkNKNWNRLUpaTkxyWE8wcXU5S0ZIQjhXWVMxcHQwOWY4SXp2RXFPZW05eU9OYzh3S1lic1pWeWg1ZHE1NVU4djhiLWZKU3BtQ1p1VVpMSmhUQm9sdTJPRmNvcHROYmtoV1RXUVNnMlBTcXk0TVN2Sk4ydVhVZUItM08zQ2VQdGdQc19jN3Joc3Y3QlFIcXJSTXZ6MGhsTWZiTFFRc1JJUnlwbWJsNVJGZG1EUnc?oc=5"
+collected_by: gnews_bunkakanko
+tier: secondary
+lang: ja
+country: JP
+---
+
+2026年12月7日付、政府との間で締結された、2026年の文化観光産業の発展を評価し、2027年に実施すべき課題を定めた会議文書。。
