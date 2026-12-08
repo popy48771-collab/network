@@ -1,0 +1,12 @@
+---
+title: "長崎を最後の被爆地に!原爆遺跡の世界遺産登録を目指して : ブログ : 長崎県議会議員 川崎しょうじ"
+date: 2026-12-07
+source: "公明党"
+url: "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOYXlmbW9yempwMGVYR1c0YU1uMzR4YjlWUld6NGZnR19VSGZsUVZsazFDTWJvbG1UM2F2YnFUcVYxNzNyWm1fN3hLd1BZZ215SjI5VTJLR2xHLVhOdHYzVTF0UEJ1aTN2cUgzSC1DUzFIMy1zSnlnSW4zTmtfTWYtM3E5QXVNb0tZb2dwLTRwNHRGRExEY1ZESjdiSmNkd1llOGYxdVdBaWM0dWpkS0k5d05mT1NTRXBpdmtVdE5DSFE3OGU1NTNrTTZKbzBwWnlDaHg5VG9VXzRDUlJPWHJYWl9zQlppd2FhRFlrT3VxNHY3bENIWHlHMnNtWEl4N1lQR0VZX01YSmFFTDFyU1czRzk0SG5fMERzd0FpRGdVVkpBOVF0V3ByR01SVEVDUGdGOGRtLWJNMEtnVVc2eWFfWVZxNEdrUnpGQU14UUxRMUhWdUExSHJMcm9QUVVjaXRYdE5MQklaOEowMkZlYWdHVA?oc=5"
+collected_by: gnews_isan
+tier: secondary
+lang: ja
+country: JP
+---
+
+長崎を最後の被爆地に!原爆遺跡の世界遺産登録を目指して : ブログ : 長崎県議会議員 川崎しょうじ。
