@@ -1,14 +1,14 @@
 # 共起ネットワーク 分析レポート
 
-生成: 2026-12-08T06:58:52+00:00
+生成: 2026-12-09T05:17:27+00:00
 
 | 項目 | 値 |
 |---|---|
-| 記事数 | 5931 |
-| 対象期間 | 1970-01-01 〜 2026-12-08 |
-| 共起単位数（文） | 8594 |
-| ノード数 | 568（絞り込み前 12812） |
-| エッジ数 | 893（絞り込み前 156538） |
+| 記事数 | 5967 |
+| 対象期間 | 1970-01-01 〜 2026-12-09 |
+| 共起単位数（文） | 8635 |
+| ノード数 | 568（絞り込み前 12873） |
+| エッジ数 | 887（絞り込み前 157453） |
 
 [Gephi Lite で開く](https://lite.gephi.org/?file=https://raw.githubusercontent.com/popy48771-collab/network/main/out/network.gexf)
 
@@ -18,36 +18,36 @@
 
 | # | ノード | 種別 | 出現文数 | 次数 | 媒介中心性 |
 |---:|---|---|---:|---:|---:|
-| 1 | 飛鳥 | 語 | 228 | 2 | 0.0000 |
-| 2 | 藤原 | 語 | 204 | 2 | 0.0000 |
-| 3 | 宮都 | 語 | 146 | 2 | 0.0000 |
-| 4 | 著作権法 | 政策・制度・法令 | 70 | 1 | 0.0000 |
-| 5 | 職員 | 語 | 61 | 6 | 0.0000 |
-| 6 | 理由 | 語 | 60 | 6 | 0.0000 |
-| 7 | 相談窓口 | 語 | 48 | 6 | 0.0000 |
-| 8 | 障害 | 語 | 47 | 6 | 0.0000 |
-| 9 | 解消 | 語 | 46 | 6 | 0.0000 |
-| 10 | 差別 | 語 | 44 | 6 | 0.0000 |
-| 11 | 対応要領 | 語 | 43 | 6 | 0.0000 |
-| 12 | 宗教法人 | 語 | 36 | 3 | 0.0000 |
-| 13 | 能力 | 語 | 36 | 2 | 0.0000 |
-| 14 | 資質 | 語 | 36 | 2 | 0.0000 |
-| 15 | 改正案 | 語 | 35 | 2 | 0.0000 |
+| 1 | 飛鳥 | 語 | 229 | 2 | 0.0000 |
+| 2 | 藤原 | 語 | 205 | 2 | 0.0000 |
+| 3 | 宮都 | 語 | 147 | 2 | 0.0000 |
+| 4 | 職員 | 語 | 61 | 6 | 0.0000 |
+| 5 | 理由 | 語 | 60 | 6 | 0.0000 |
+| 6 | 相談窓口 | 語 | 48 | 6 | 0.0000 |
+| 7 | 障害 | 語 | 47 | 6 | 0.0000 |
+| 8 | 解消 | 語 | 46 | 6 | 0.0000 |
+| 9 | 差別 | 語 | 44 | 6 | 0.0000 |
+| 10 | 対応要領 | 語 | 43 | 6 | 0.0000 |
+| 11 | 宗教法人 | 語 | 36 | 3 | 0.0000 |
+| 12 | 能力 | 語 | 36 | 2 | 0.0000 |
+| 13 | 資質 | 語 | 36 | 2 | 0.0000 |
+| 14 | 改正案 | 語 | 35 | 1 | 0.0000 |
+| 15 | 文化資源 | 政策・制度・法令 | 34 | 2 | 0.0000 |
 | 16 | mext | 語 | 33 | 2 | 0.0000 |
 | 17 | 大使 | 語 | 33 | 5 | 0.0001 |
 | 18 | 文化観光推進法 | 政策・制度・法令 | 32 | 2 | 0.0000 |
-| 19 | 文化資源 | 政策・制度・法令 | 32 | 2 | 0.0000 |
-| 20 | 経る | 語 | 32 | 4 | 0.0000 |
-| 21 | 主催 | 語 | 31 | 4 | 0.0000 |
-| 22 | 交付 | 語 | 31 | 2 | 0.0000 |
-| 23 | アーツカウンシル東京 | 組織・地域・人物 | 29 | 2 | 0.0002 |
-| 24 | 会議資料 | 語 | 29 | 2 | 0.0000 |
-| 25 | 東京文化会館 | 文化施設 | 28 | 3 | 0.0000 |
-| 26 | 挑戦 | 語 | 28 | 2 | 0.0000 |
-| 27 | アーツカウンシル | 政策・制度・法令 | 27 | 3 | 0.0000 |
-| 28 | 公募開始 | 語 | 27 | 3 | 0.0000 |
-| 29 | 参事官 | 語 | 27 | 1 | 0.0000 |
-| 30 | 寄付 | 語 | 27 | 3 | 0.0000 |
+| 19 | 経る | 語 | 32 | 4 | 0.0000 |
+| 20 | 主催 | 語 | 31 | 4 | 0.0000 |
+| 21 | 交付 | 語 | 31 | 2 | 0.0000 |
+| 22 | アーツカウンシル東京 | 組織・地域・人物 | 29 | 2 | 0.0002 |
+| 23 | 会議資料 | 語 | 29 | 2 | 0.0000 |
+| 24 | 東京文化会館 | 文化施設 | 28 | 3 | 0.0000 |
+| 25 | アーツカウンシル | 政策・制度・法令 | 27 | 3 | 0.0000 |
+| 26 | 公募開始 | 語 | 27 | 3 | 0.0000 |
+| 27 | 参事官 | 語 | 27 | 1 | 0.0000 |
+| 28 | 寄付 | 語 | 27 | 3 | 0.0000 |
+| 29 | 歌手 | 語 | 27 | 4 | 0.0001 |
+| 30 | 対象事業決定 | 語 | 26 | 2 | 0.0000 |
 
 ## 話題を橋渡ししているノード（媒介中心性 上位）
 
@@ -62,11 +62,11 @@
 | 5 | 松江市 | 0.0002 | 13 |
 | 6 | 社名入り腕章 | 0.0002 | 4 |
 | 7 | アーツカウンシル東京 | 0.0002 | 29 |
-| 8 | 納付 | 0.0002 | 11 |
-| 9 | 自律的 | 0.0002 | 9 |
-| 10 | 習志野文化ホール | 0.0002 | 13 |
-| 11 | 浸水 | 0.0001 | 5 |
-| 12 | 派遣参加者 | 0.0001 | 5 |
+| 8 | 自律的 | 0.0002 | 9 |
+| 9 | 習志野文化ホール | 0.0002 | 13 |
+| 10 | 浸水 | 0.0001 | 5 |
+| 11 | 派遣参加者 | 0.0001 | 5 |
+| 12 | 納付 | 0.0001 | 11 |
 | 13 | テリー伊藤さん | 0.0001 | 8 |
 | 14 | 千葉 | 0.0001 | 19 |
 | 15 | 脱税 | 0.0001 | 9 |
@@ -112,26 +112,26 @@
 
 | # | ペア | surprise | 直近NPMI | 以前NPMI | 新規 |
 |---:|---|---:|---:|---:|:--:|
-| 1 | ホテル開発 — 三菱地所 | +0.877 | 0.877 | 0.000 | ★ |
-| 2 | 大名 — 福岡 | +0.836 | 0.836 | 0.000 | ★ |
-| 3 | ホテル開発 — 福岡 | +0.835 | 0.835 | 0.000 | ★ |
-| 4 | 三菱地所 — 福岡 | +0.792 | 0.792 | 0.000 | ★ |
-| 5 | 三菱地所 — 有形文化財 | +0.745 | 0.745 | 0.000 | ★ |
-| 6 | ホテル開発 — 大名 | +0.713 | 0.713 | 0.000 | ★ |
-| 7 | ホテル開発 — 有形文化財 | +0.713 | 0.713 | 0.000 | ★ |
-| 8 | 悪用 — 脱税 | +0.277 | 1.000 | 0.723 |  |
-| 9 | 脱税 — 宗教法人 | +0.246 | 1.000 | 0.754 |  |
-| 10 | ムーブメント — ジャパン | +0.210 | 1.000 | 0.790 |  |
-| 11 | 東京芸術文化創造 — カテゴリー | +0.200 | 1.000 | 0.800 |  |
-| 12 | 発信助成 — カテゴリー | +0.200 | 1.000 | 0.800 |  |
-| 13 | 長期助成 — 芸術創造活動 | +0.181 | 1.000 | 0.819 |  |
-| 14 | 消費税 — 未納 | +0.164 | 1.000 | 0.836 |  |
-| 15 | 東京芸術文化創造 — 海外映画祭参加活動 | +0.164 | 1.000 | 0.836 |  |
-| 16 | 東京芸術文化創造 — 芸術創造活動 | +0.164 | 1.000 | 0.836 |  |
-| 17 | 発信助成 — 海外映画祭参加活動 | +0.164 | 1.000 | 0.836 |  |
-| 18 | 発信助成 — 芸術創造活動 | +0.164 | 1.000 | 0.836 |  |
-| 19 | TRCグループ — 主催 | +0.164 | 1.000 | 0.836 |  |
-| 20 | 大阪共立 — 主催 | +0.164 | 1.000 | 0.836 |  |
+| 1 | 三菱地所 — 福岡 | +0.831 | 0.831 | 0.000 | ★ |
+| 2 | 大名 — 福岡 | +0.831 | 0.831 | 0.000 | ★ |
+| 3 | ホテル開発 — 福岡 | +0.796 | 0.796 | 0.000 | ★ |
+| 4 | ホテル開発 — 三菱地所 | +0.788 | 0.788 | 0.000 | ★ |
+| 5 | ホテル開発 — 大名 | +0.677 | 0.677 | 0.000 | ★ |
+| 6 | 悪用 — 脱税 | +0.276 | 1.000 | 0.724 |  |
+| 7 | 脱税 — 宗教法人 | +0.246 | 1.000 | 0.754 |  |
+| 8 | ムーブメント — ジャパン | +0.209 | 1.000 | 0.790 |  |
+| 9 | 東京芸術文化創造 — カテゴリー | +0.200 | 1.000 | 0.800 |  |
+| 10 | 発信助成 — カテゴリー | +0.200 | 1.000 | 0.800 |  |
+| 11 | 長期助成 — 芸術創造活動 | +0.180 | 1.000 | 0.820 |  |
+| 12 | 東京芸術文化創造 — 海外映画祭参加活動 | +0.164 | 1.000 | 0.836 |  |
+| 13 | 東京芸術文化創造 — 芸術創造活動 | +0.164 | 1.000 | 0.836 |  |
+| 14 | 発信助成 — 海外映画祭参加活動 | +0.164 | 1.000 | 0.836 |  |
+| 15 | 発信助成 — 芸術創造活動 | +0.164 | 1.000 | 0.836 |  |
+| 16 | docomomo — ジャパン | +0.144 | 1.000 | 0.856 |  |
+| 17 | 理由 — 職員 | +0.132 | 1.000 | 0.868 |  |
+| 18 | 東京芸術文化創造 — 長期助成 | +0.131 | 1.000 | 0.869 |  |
+| 19 | 発信助成 — 長期助成 | +0.131 | 1.000 | 0.869 |  |
+| 20 | カテゴリー — 長期助成 | +0.124 | 1.000 | 0.876 |  |
 
 ## 文化施設・政策と結びついている語
 
@@ -142,14 +142,13 @@
 - **東京文化会館**（文化施設, 出現28文）: 殿堂(0.81), バレエ公演(0.77), 年休館(0.77)
 - **アーツカウンシル**（政策・制度・法令, 出現27文）: 日付更新(0.79), 支援情報(0.77), 沖縄(0.75)
 - **文化観光推進法**（政策・制度・法令, 出現32文）: 拠点計画(0.89), 地域計画(0.82)
-- **文化資源**（政策・制度・法令, 出現32文）: 国際協力室(0.77), 記念物課文化遺産(0.77)
+- **文化資源**（政策・制度・法令, 出現34文）: 国際協力室(0.76), 記念物課文化遺産(0.76)
 - **劇場法**（政策・制度・法令, 出現5文）: 公開シンポジウム(0.87)
-- **著作権法**（政策・制度・法令, 出現70文）: 改正案(0.77)
 
 ## 話題のかたまり（Louvain コミュニティ）
 
 - **クラスタ 0**（17語）: YouTube、報道関係者、配信、方向け、ウェブ会議、模様、ライブ、講演資料、講演映像、無料配布中、tver、見逃す
-- **クラスタ 1**（15語）: 納付、島根県松江市、消費税、納付発覚、年以上未申告、円申告、未申告、市内、未納、松江市、申告漏れ、努める
+- **クラスタ 1**（15語）: 島根県松江市、納付、消費税、納付発覚、年以上未申告、円申告、未申告、市内、未納、松江市、努める、円余
 - **クラスタ 2**（12語）: 自治体職員向け、派遣参加者、海外派遣プログラム、アートマネージメント人材等、公募開始、無理、パートナーシップ、札幌、文化事業、官民連携、民間、アーツカウンシル東京
 - **クラスタ 4**（11語）: 自律的、フロンティア、運営モデル、持続的、ファンドレイジング、集団、繋がり合う、国際シンポジウム、学び合い、継続的、協働
 - **クラスタ 3**（11語）: 計画断念、客席、暫定利用、雨漏り、習志野文化ホール、休館中、千葉、鋸山、認定審査、結論、浸水
@@ -157,32 +156,32 @@
 - **クラスタ 6**（10語）: 脱税、マネロン、違法行為、悪用、宗教法人、不正利用、恐れ、関文科相、売買、ネット
 - **クラスタ 9**（9語）: 採択先、文化芸術活動基盤、強化基金、コンテンツ制作、専門人材育成、クリエーター支援基金、確保等、中核、年度補正予算事業
 - **クラスタ 7**（9語）: 辞任、謝罪、年内国内公演、ピアニスト反田恭平氏、奈良県文化政策顧問、収益、反田恭平被告、寄付、ピアニスト
-- **クラスタ 8**（9語）: 配分、BGM、歌手、閣議決定、BGM使用料、使用料、改正案、権利創設、著作権法
+- **クラスタ 8**（9語）: 宗教法人格、コラボ等、普及啓発、不正利用防止、不正利用対策、フォーム、主夫道、受託、ポスター
 
 ## 最近の記事
 
-新しい順に20件（全5931件は `articles.html` / `articles.csv`）。
+新しい順に20件（全5967件は `articles.html` / `articles.csv`）。
 
+- [都心にある「しょうゆ」老舗→「ホテル」に 国の登録有形文化財「表座敷」「裏座敷」保存して活用へ 福岡](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oa0dOVDlJM0VkaERPSFFFN2lpRTRNdng0WWQ4T0Fud3YxdkJDTHIxVXRNZ2cxVmRLdWNsMk0zTk1mUWxpZ0pVNGwtVQ?oc=5)<br>　2026-12-09 / TVer
+- [貴族が愛した「蘇」は生キャラメルのような味?世界遺産登録「飛鳥・藤原の宮都」で蘇る幻の乳製品(WEB歴史街道)](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVzAxZDdNbDZuUEd4ZVE5d25iYjBqbGlsY01JRTJrZ0JpcDBzek1TQnRfMXlsdnhtVURrMGdPNGtzd2xsQzY0TDNhalFYa0VHYmV5eGRNMXp4VV9GVG53Wm5CYmFSZ2tnQUxJT2tOSC12eFBKc25feVNJSS1nMzVRQ1F1bGVLQUxt?oc=5)<br>　2026-12-09 / Yahoo!ニュース
+- [日本遺産村上海賊企画展「究める」](https://news.google.com/rss/articles/CBMicEFVX3lxTFBBUkRmYkZXUUVmQlR2ZVlQMF9mS2VTcUhld19UakNmZFdoc2Nmb0Z2alpGYkhOXzhDeGUteGJtalIzZ21qbE9zMjBGbTMxTHF5bXNCdHZzcHNRcXVKUkV3WGFlSEhQbjVkc0RHZFcwRXA?oc=5)<br>　2026-12-09 / 尾道市ホームページ
+- [日本遺産村上海賊 尾道・今治巡回展 村上海賊人物伝10選](https://news.google.com/rss/articles/CBMicEFVX3lxTFAwYjZDN2M1SWhnZ1hZZDhXNHJKdG1Fdml4RDNiU0FrSTBnM2dHSmhpQVNDQ2tjMFZQeHkyaTAwVjJwbERyZFAtcm0zWlJQYXdBREJCTWtJZy1SZ2VXNU0xN2pLbVRUT0JQalI5dW5CRFc?oc=5)<br>　2026-12-09 / 尾道市ホームページ
+- [日テレNEWS NNN 12月8日(火) 19:25 「日本の書道」ユネスコ無形文化遺産登録で越前和紙の注文増 生産追い付かずフル稼働状態 需要の増加見込み問屋からの問い合わせ相次ぐ 越前市の和紙メーカー 新規注文受け付けは1か月待ちに|報道/ドキュメンタリー|見逃し無](https://news.google.com/rss/articles/CBMiS0FVX3lxTE84YTZ3RTdYS3VSR0t1U0lDSnVfSzd1d2p4YlNacUJTMEp5cUV5UElFTlVWU0dNN2tWVk5IdV9IVHZCU1RScjVCLUNsSQ?oc=5)<br>　2026-12-09 / TVer
+- [新たに社会教育施設整備 二ツ井地域3施設を集約 能代市12月議会一般質問](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WVkhMSmlCaUNYUlQ4NW5laXpfbVFmVzYyUmM5b3hKM2VIYmZxYmFzVnJUMmg5cnVjWHFhZ1otak9OYS00Znl3?oc=5)<br>　2026-12-09 / 北羽新報社
+- [宮島で世界遺産登録30周年イベントが急遽中止へ 初日に予定の2倍を全て配布](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vSmQ1VW5RYkxvMURGdjQ3cDdfQllRNlByUk84eGpfaVFkeTdJX2xwbFZvUnRuM01SOEZoTDA5dWl0UExhc2NYLQ?oc=5)<br>　2026-12-09 / 旅やか広島
+- [【対象事業決定のお知らせ】2026年度 第2回「スタートアップ助成」](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSWjdVVkw1UjZURzNNRnY0Y1lyNGRIZVZoZUo1QzVZdC0zT1YtSDk4Ymd2eHJ5T1hfUVpJTlVwSC1Sc3BkNko0Wk5EM3hqMDRHYjVzNDhoVQ?oc=5)<br>　2026-12-09 / アーツカウンシル東京
+- [【寄稿】倭人が初めて目にした仏像か 出土の「神獣鏡」の中に「仏獣鏡」 九博・特別展「卑弥呼の鏡」 九州国立博物館学芸員・小澤佳憲さん](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XSWNaUDhXcU5oRnprRk1IMUZwYk1UclNYNVR5NWZBQzd1ekt3cFFyc3lmY0lQS1JBN2lIVDZRSjBSNnpzWnRwdkxmMTVSQlU?oc=5)<br>　2026-12-09 / 熊本日日新聞社
+- [<写真グラフ>広島の原爆ドーム世界遺産登録30年 れんがの寿命は残り200年](https://news.google.com/rss/articles/CBMiWkFVX3lxTE43Wk1YS2lSWGhud0hvazVjLTFRdEpaWk5VS3dqY1pQdV9Gc2N3V0J6QllldVlDZEVSNWQ5c1R6ODdaWlpQTmlxX2VoYS1BM0E5WTQ1ZEdvblZGdw?oc=5)<br>　2026-12-09 / 中国新聞デジタル
+- [統計を標準化し、成長率と文化・観光産業の貢献度を測定する。](https://news.google.com/rss/articles/CBMiswFBVV95cUxQVnQ0T1lmQW5qNS1VX0VwRzRrQzl2alNGWEd0a0lDcHpHd19DREpBaWdtVjBJTGtMNjFzdm1DRHI1aGNVeFJfbUFlQjhUOFJPeHIwdUgzTWxvUUhBTF9nU3dMWHRPOXR5RTdzR2wyeHAzWmpBVUhhdi1JVE5xYVVTLU84Um4zdVJmOF9YQnBJYmhrT3dBaVJFOG1mTlQxeWtlZURNalUtdU9JWmxndjUzT1VsSQ?oc=5)<br>　2026-12-08 / Vietnam.vn
+- [犬たちが文化財の守り手に!? 害虫のフェロモンを嗅ぎ分けるオーストラリアの新たな試み](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fal9ZYnFVTi0xcHJncWNLeGR1dFZTZEhad3A2T1RtNWpWYng2ckVYVlhYTFNhbVU0SHRJTEhSNS0xQm54cTQxazl4NjhMdGc?oc=5)<br>　2026-12-08 / ARTnews JAPAN
+- [無形文化遺産の書道に親しむ 群馬・安中原市小で地元書道家がパフォーマンス、児童も挑戦](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TdXlXWHBadUIyMDQ2Nm1abHVYNEVLWVhKX1YyX3ZHallNTHhBbktYR0pla0RxeXNIUlRncjllcFJJX0Vpdzg0elROb2U5eDMxVHk0R2hlRE9kUQ?oc=5)<br>　2026-12-08 / 上毛新聞電子版
+- [法隆寺で「お身拭い」始まる 国宝「釈迦三尊像」などに積もったほこり落とし新年の準備 世界遺産登録の翌年から続く](https://news.google.com/rss/articles/CBMiV0FVX3lxTE1saHZKejVncDVuWUZqNFl5R2I3RDJhbE1rUjRtNGlMZEZKRGNQTWJ5eEkzcnVnQWxhcVgyZjJHczhXT2gxU052N2tjY2Ruekk3d0EydU5rcw?oc=5)<br>　2026-12-08 / TBS NEWS DIG
 - [日本工業大学工業技術博物館が「登録博物館」に登録](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ERS05N1EyWUhXRFpuNVdHMDdxS0MyZFB0UmR5MC1aeXF4R0ZEd2IxMlhKOENnQUlDQXdVb0VyUTh3LVRNYmNRVGdiRXRETXAxcEZCN2pvSWhDVGgtY1E?oc=5)<br>　2026-12-08 / 沖縄タイムス社
 - [文化庁の公式YouTubeチャンネルで、「個人クリエイター等権利情報登録システム」の関連動画3本を公開](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SWE52MWs2MFJrZ1dmOWhKeXJXUFVKZkplU1Zsd3J1Wm5DVEFhaUxBRG85TzRva2ZVQ1gwTy1Pc3k2OG9NZXF2T2hYNU9aekVkUkc3VQ?oc=5)<br>　2026-12-08 / 音楽業界総合情報サイト
 - [文化審議会第6期文化経済部会建築文化ワーキンググループ(第2回)を開催します](https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94476301.html)<br>　2026-12-08 / 文化庁 広報・報道・お知らせ
 - [文化・観光産業におけるデジタル変革:基礎構築から画期的な導入まで。](https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ1RDZ1ZReXRCYnZiSXVNa2U2RmJOdHVaTzkycnZTZGlIR1owbWRDeHRJY0RnREZOam1PbzBFdkJzZXc3NWZSWGZUVWdRU2EwdFBhU0ZadUFGWG03eFNZVVNPU2x4aDNVN2tSZEhvQmFadEctcHlGQ3BiS25fek5tRl9aUDBoVU9jRkp1blEwZW1kcGJqVHlFWUNkNThfeG9YT1NUWDdOd2RUbC15Z1E?oc=5)<br>　2026-12-08 / Vietnam.vn
 - [文化・観光バリューチェーンの強化。](https://news.google.com/rss/articles/CBMickFVX3lxTE53eEJNem44VjBxSnFyYUV0YXNNbkZ3Z1BJam01MW1xYjRGM3g2ckpxaEJZMEtPaVNKU0ZIM2xteUNFSFJjYmU1eGxGVGxmMWk4bVZFTE9ZN2lhVTRUZU9WdzRKUGNERFg2cWZQaWVZR1dUQQ?oc=5)<br>　2026-12-08 / Vietnam.vn
-- [原爆で左脚失った女性の意志受け継ぎ原爆ドーム前に立つ男性、20年で186か国・地域30万人に平和のガイド...ドーム世界遺産登録30年「ここで伝える」(読売新聞オンライン)](https://news.google.com/rss/articles/CBMif0FVX3lxTFBqSldrLXktaTVmU1o3OVc2VGVGYXhSZ2c3TjlfQ044UEZ1NVBadXR1Smtwd1JLVjR5bFVjQzZ4dUhGR2p3Ui1EQVZoQ212SC1WLW9YN0lXdmloclJTXzJYa2JzLWczSDRwMnd6aHVUSFYyYmpQWnNjdmhBX0JrS0U?oc=5)<br>　2026-12-08 / Yahoo!ニュース
-- [北朝鮮、テコンドーの無形文化遺産「単独登録」を住民に伝える](https://news.google.com/rss/articles/CBMiX0FVX3lxTE96eER3SExxT2I2YXUxekQtTVhoRzJja2ptQ05LZzdkYnN5WC1JM2ljdzVjbElJdmNfUjYzMWUyLWhiY3Y2bVNDZjdwc0F4MU9uUEdDQkNJQzRGVkNtb0lV?oc=5)<br>　2026-12-08 / 千葉テレビ放送
-- [ベトナム民族文化観光村における少数民族コミュニティへの支援を強化する。](https://news.google.com/rss/articles/CBMirAFBVV95cUxOZmRjQlJmcDlsQlVEYWFzVHQ0aHc5NlZ3U0NsMUp6dXp2d000UUdiZ3prU1VWVWJmQXg5QXloUWVNTVNYMXlPMzU4TkJuZ0t5X2lLOXlfNjl1UUt3RHNVSVFIOGRxUGVGLVBuWnE5R0ZZRTNqbFVBeldUazU2dVZ0Q0VvOEFnbmNERDV2U3hGRnhxOS1IUFR6QXJkd3plMDBxOFJPcXctemlsNktl?oc=5)<br>　2026-12-08 / Vietnam.vn
-- [ベトナムの文化・観光産業を活性化させるため、4つのデジタルプラットフォームが発表された。](https://news.google.com/rss/articles/CBMinAFBVV95cUxONWxURE00OEtfUW1mVjVaMEtDci1jOE5QSjViWHZHZzdkR05xLUVFbmNxMERWZ1pVOEE2ZUh5TWJNSXVncnUwbU45UWNsSUZFVWpETGVua014YWUzdG9xdU9lc2Z6R21UY3F2bFNZNW14UktzZEwxMER2N3lVMGlkMy16UjNCcHh6WWlMNXBEd1Rmdkplc1dSbmV1Z2U?oc=5)<br>　2026-12-08 / Vietnam.vn
-- [ハノイ市は、文化・観光スペースを創出するため、フンフン橋の131のアーチを取り壊す予定だ。](https://news.google.com/rss/articles/CBMimAFBVV95cUxNVy15UDNxRTJMSnlzdUtQN25kemw0empOQUN5Q3FzWlhrS0pzTUZSN1NDYk51M1NMWU5tNGtPY3pvYzJKVkxhNEdjNzRnNl9mSXNoVm8xV205a1J6cWdIUUlnejh0cFdqME5rdGwxSkVwWmZJWmUydHVyMUhmakV3S2FnRnVIQXBsZHJmNTNxNkhYUTlESmd1RA?oc=5)<br>　2026-12-08 / Vietnam.vn
-- [ドイツ左翼党議員と吉良氏 文化政策巡り懇談](https://news.google.com/rss/articles/CBMidEFVX3lxTE16QmxJbXlGM2ExYUtGQkZGZWhVejhqY01Rb2g2ZkprNTVTOVZucDliSm1YSk15dlYtRy16RzZKRXB4RjRiOU1wRmROWTYxY3liUzhjT3Y1UG5VUTM2cjZ3aVp4SUVWdnhxMHVXOVh1TTN6bzJj?oc=5)<br>　2026-12-08 / 日本共産党
-- [【江戸川区】改修中の総合文化センター、2027年11月までの予定だった休館が延長に。開館時期は未定です](https://news.google.com/rss/articles/CBMibkFVX3lxTFBlRkY0aEQzTlhIeXp1Zm1mSmVTd0hWQ2xVRl9kUGRzU1JzaTFnMjBSTGhtUkx1blNtc21pYXZCT3hTNmFMeXV6YnVnRFBxVnQ3V2JFcm5sYnZkLUx1ZjlSTGZpWXpJclhwdVFJdENB?oc=5)<br>　2026-12-08 / 号外NET 江戸川区
-- [【対象事業決定のお知らせ】2026年度 第2期「芸術文化による社会支援助成」](https://news.google.com/rss/articles/CBMiV0FVX3lxTE5yNmlFYkpQa01hSWFIclZBWmpYN19XUXVQWnhKQ3VSclh2RjV6cmEyRTRuOFlvZXU1WmM3bFliOWtLazRtYWttel9IS1BKXzhZX0hRSGlZQQ?oc=5)<br>　2026-12-08 / アーツカウンシル東京
-- [【対象事業決定のお知らせ】2026年度 東京芸術文化創造発信助成「カテゴリーI[単年助成 第2期]芸術創造活動」「カテゴリーII[長期助成]芸術創造活動」「カテゴリーIII[長期助成][単年助成 第2期]創造環境向上活動」「カテゴリーIV[長期助成]海外映画祭参加活動」](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GN3hiaHh5TTJMN3ZPTUdnZ29zWWZPXzFxcFpyeEdSU3N5QUZWMTBHSUFFcW5lT2FnQ08wc3pJT1k1RGlkT3JZbGVNMC1uZnc3ZDJBLUlDNA?oc=5)<br>　2026-12-08 / アーツカウンシル東京
-- [APEC 2027は、文化・観光産業の発展において画期的な出来事をもたらすだろう。](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamdqeVJkZk8xWVBnLVpoemd3VFBxMWhxRGNuUEdpMk04ZE9QTlFnYkI2amFRN25reVAtdFRoeEpKdEpsV25mSFp1OW5yLXAtbWwtWUUybHlXTFA3azg1SmhOT2dUaWRqTFhlbjVLd2l6WFNDWVNTZ1RwbjhHcEMyTmkwQTZaUkRGRDZLUnBwN0VwX0FHNlRB?oc=5)<br>　2026-12-08 / Vietnam.vn
-- [AIに論文を読み込ませるのは著作権侵害になるのか――文化庁が示す境界線は「享受目的」の有無](https://news.google.com/rss/articles/CBMiQkFVX3lxTE5kSE5fUGtOdnBOUHU1QmMzSkd4bHVDbUdEV2hEckJlV2IxaDdyQkJVbHBhZTNYU2dzeGQ1NE1BTDVTUQ?oc=5)<br>　2026-12-08 / shiritomo
-- [駒ケ根市立博物館学芸員の福澤友美さん](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tZU9fRE1XMkRfeWRSb1RGNThBNVM1NklCdnI5Zno3d1JXd3VjN0R2cGdfMy1OZ1BQVWZIVXFsVHU3aE1raEJWNG9HX0F6QXl2?oc=5)<br>　2026-12-07 / 伊那経済新聞
-- [駒ケ根市立博物館でライチョウ復活の歩みをたどる企画展 関連イベントも](https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5Ni0tWEZnbDRnN2VIVUhsWEFwTUxaX3l5ejF0VWgxMjQ1NlczSWpaSVkzV0oxc000cTc4ZnlvemlWRU03d3U2M0lpQnk?oc=5)<br>　2026-12-07 / 伊那経済新聞
-- [長谷工が「飛鳥・藤原の宮都」の世界遺産登録で記念講演会 日本総研寺島会長らが意見交換](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aM0F6ejhET3BJdWQtLWkyYnQ2eVBJV21IZTNrWEt5Z3FTbGt0QlYwWWpsWWpFMDZDMm55NVhHWHdfUm95M1I4SU9xR2R5cXdoMk54ZmlGSUhndVBocmRz?oc=5)<br>　2026-12-07 / 奈良新聞デジタル
-- [長崎を最後の被爆地に!原爆遺跡の世界遺産登録を目指して : ブログ : 長崎県議会議員 川崎しょうじ](https://news.google.com/rss/articles/CBMi8AJBVV95cUxOYXlmbW9yempwMGVYR1c0YU1uMzR4YjlWUld6NGZnR19VSGZsUVZsazFDTWJvbG1UM2F2YnFUcVYxNzNyWm1fN3hLd1BZZ215SjI5VTJLR2xHLVhOdHYzVTF0UEJ1aTN2cUgzSC1DUzFIMy1zSnlnSW4zTmtfTWYtM3E5QXVNb0tZb2dwLTRwNHRGRExEY1ZESjdiSmNkd1llOGYxdVdBaWM0dWpkS0k5d05mT1NTRXBpdmtVdE5DSFE3OGU1NTNrTTZKbzBwWnlDaHg5VG9VXzRDUlJPWHJYWl9zQlppd2FhRFlrT3VxNHY3bENIWHlHMnNtWEl4N1lQR0VZX01YSmFFTDFyU1czRzk0SG5fMERzd0FpRGdVVkpBOVF0V3ByR01SVEVDUGdGOGRtLWJNMEtnVVc2eWFfWVZxNEdrUnpGQU14UUxRMUhWdUExSHJMcm9QUVVjaXRYdE5MQklaOEowMkZlYWdHVA?oc=5)<br>　2026-12-07 / 公明党
+- [大阪観光大学、1月23日(土)に泉佐野市の日本遺産「日根荘」をテーマに、歴史文化資源の観光活用と高付加価値化について考える「日本遺産シンポジウム」を開催(XRガイドコース|単科受講受付中!)|Infoseekニュース](https://news.google.com/rss/articles/CBMickFVX3lxTE5ORElEaDRHYmY1NVJkZm5HWkN0SHJHeS1qTWdHTFRDM0RiT1RWYmIzM1hXdUJkQ2kwcnYtOGZHNzNFYk95OU94UGhyZXc3Q3c2WFBkcEE1Ry1BMU1yRXF2RzY3WDJUdmRXZ3RpTDFwdjd0UQ?oc=5)<br>　2026-12-08 / Infoseek
 
 ---
 
