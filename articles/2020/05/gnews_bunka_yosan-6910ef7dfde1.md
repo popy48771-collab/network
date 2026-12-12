@@ -1,0 +1,12 @@
+---
+title: "【諦めないでシリーズ!!「#文化芸術家や関係者の皆さまへの支援策」を紹介します】"
+date: 2020-05-30
+source: "公明党"
+url: "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQbU9GSFlCNHV2bDluQmI5ZUhqZ3VQaHFvN01BbktCM0lqLWVLQ3A1YjlZRDR5TFBlUWxKQmdtYmhCTWoxTlVfNDZlVmctNld3enBxTG96NUhlNXI3N1duUGxDWmZvRHc1Zm9CQjVqNm1pd2JMWndKejZfYjN4R09WZE0wejNXSzAwclpqbUxSUTdYR0tzVlJzbWp4VFF4cHBObjRrOGIyeXFyU2dXSE0zVkwtckNMZVdZUmtNbmN6S0JRYUR3VWxZbTF0ZzlFQUhEMDhKN1FVMDRZUWVvSURtdnJoODIwQ3FFSDkzb045UTl5NVRUZWoxcDZYZkg2ZEw0c3YySjh0QW9YVzh3UEhSbEtSOTl0WHdaa2ZubDI2SkctRjFna0N0UkhuckVuV2l1cVdEYVdQeTl6YzJqQWlTV0NaejBhMEljNVNyaENWN2g5UlVjeXMzZnhUbFlOdjhxdVZhVVQtYWFHeGs1T0NlTzdxYjNpdGNR?oc=5"
+collected_by: gnews_bunka_yosan
+tier: secondary
+lang: ja
+country: JP
+---
+
+【諦めないでシリーズ!!「#文化芸術家や関係者の皆さまへの支援策」を紹介します】。
