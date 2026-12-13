@@ -1,0 +1,12 @@
+---
+title: "検閲ではなく勇気と自信とチャンスを-あいちトリエンナーレ2019全面再開を巡って"
+date: 2019-10-10
+source: "ニッセイ基礎研究所"
+url: "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zdzRaTF9WVWFWb2g0eGJMUzRPbnI0R2dvTlM1MWdFbDFScDBxZ3M1YkZEbGl5OHVpLVlSRldjVTg4VFFfWGt4TFZHSnU0ay1qNV8wV0NGbGxWZ2pZNF9TOHhfU3RnUURvOGdDNG1Na9IBf0FVX3lxTE9BaG9mLUJxMHA1MkQ3bzkwMWgxcHhkanozYzJ3UjVic1VQLWdvT0NKbWVlQWZIVThqcWlGMWtTV1lfRDlUR3pwSmdIdF9tWTBNZmhZSWdDZDZXeGtUaERKV21NWDJnd0d4Y0lYU0dfcVctUUVQYW9YQzFaMUJ0VTg?oc=5"
+collected_by: gnews_geijutsusai
+tier: secondary
+lang: ja
+country: JP
+---
+
+検閲ではなく勇気と自信とチャンスを-あいちトリエンナーレ2019全面再開を巡って。

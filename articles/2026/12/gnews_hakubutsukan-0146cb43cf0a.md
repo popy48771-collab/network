@@ -1,0 +1,12 @@
+---
+title: "古文書を食べる外来害虫「ニュウハクシミ」広島県の文学館で発見され企画展が中止に、1点モノの文化財を守れ!北海道の学芸員が突き止めた弱点で撲滅へ"
+date: 2026-12-12
+source: "dメニューニュース"
+url: "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MME9WRE9UVWFCTGlkN2ltNjNEX2lVN1FZbzNwaEtFT2hvS2RiUXk3MmJxN014eHRVSU4wNzh2V19PTlROTTUxSXVxSUJIa3lXTFFNTkwyYnIzYUk2MHJTQm10aDhMT3pqYXF0S08xMNIBdEFVX3lxTFBPdVJZZ2Vfa3NFQkhSOHJpRVJRbkxaWnZROUNMN0pnTGprRVJhUC1OdU92TE85aHBHMzdqaFFBdlF4YTBhY1dDdU94WFJDeWhjbmFSZ2JybVFLWGlZQlNWOE1xV1pQb2FPZlpoY0xnTC11Vjlt?oc=5"
+collected_by: gnews_hakubutsukan
+tier: secondary
+lang: ja
+country: JP
+---
+
+古文書を食べる外来害虫「ニュウハクシミ」広島県の文学館で発見され企画展が中止に、1点モノの文化財を守れ!北海道の学芸員が突き止めた弱点で撲滅へ。
