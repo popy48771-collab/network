@@ -1,0 +1,12 @@
+---
+title: "「津山建築祭」全国が注目 文化庁主催の展覧会で重点紹介 東京・大阪・名古屋とともに/岡山・津山市"
+date: 2026-11-26
+source: "津山朝日新聞社"
+url: "https://news.google.com/rss/articles/CBMiywJBVV95cUxPcDdxekt5SmpNdVJmZzVob2wxQ3lucU5kUzRoa2gwYkdqcEFVd1BGMEgweWpleVluVDdZSzdXZ0M2MFlpOW5vOHlMT3NtRHZFVWxTel83NVFkZXN5d1lGa20zX3p2UkhpUUg3b1hHTmhBTmpha0daZENqUGZzWUlKTHA0UEQ1Y1hiNFp6NHA3OXRvNjNUTDEzNlIxb1VyTjVEaE9vZE4tNkg4YjNrM2JiMUlBQ1VqUGpjWTRZMjhoSi04WnRRVFc0MXdyLWtOQWxVc3VObmJvYjNMeVJHZUNySUJvRE5ab01tTjU3VGtRNVB0STZ3UzlSdFA1R1M0cjh5WEgwd3pjTy1JaGRBQzF1WUNaZ3ZjdHlyZDJyak9oMUlFcFdZeFVFVHROd2t1MGRBbWQtcnpFVm56LTNzbkZfQ2hHYzJNcFRpVTNn?oc=5"
+collected_by: gnews_bunkacho
+tier: secondary
+lang: ja
+country: JP
+---
+
+「津山建築祭」全国が注目 文化庁主催の展覧会で重点紹介 東京・大阪・名古屋とともに/岡山・津山市。
