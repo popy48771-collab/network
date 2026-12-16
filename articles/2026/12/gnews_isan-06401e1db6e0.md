@@ -1,0 +1,12 @@
+---
+title: "世界遺産登録30年、峨眉山・楽山大仏を守る中国の知恵"
+date: 2026-12-15
+source: "dメニューニュース"
+url: "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV3hlcHA4MUhJa1F6R3FVeDFQV3hkb1hMN2I1NmVrZDlNMEEtUkJKX2l0MV9XTGdPbkZfWkxjLTZHQWE1UFJNRDVtaXBVdWx2dWtXSEV6Q0lkdUhpYkw3V3JBc0Rkd0lZWFFCa2M0SExUUFlDTnBvRkNCSWpCdU5UcTh0Yjc4U3l0NkhR0gGQAUFVX3lxTE15eFZ6RlRQUUM1VXlRNEZQdlJ1R2pObi00dXFlcjBwRG9YQXFMQWZnU19SX2wyeUtzZkFsRk45aVdGYzlVaGphdVFKYXBKeDNKNGdDdTRCU3B6U3lnQUdtX0JGRzlROW05Sk5ibWYyQnItc2NIMzBwWDRIeEVJbUJqZVVTTWxXLVNoN0MwQVlHTg?oc=5"
+collected_by: gnews_isan
+tier: secondary
+lang: ja
+country: JP
+---
+
+世界遺産登録30年、峨眉山・楽山大仏を守る中国の知恵。

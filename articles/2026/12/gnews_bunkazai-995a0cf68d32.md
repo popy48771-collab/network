@@ -1,0 +1,12 @@
+---
+title: "「紡ぐプロジェクト」2027年度の修理助成対象、京都・松尾大社の重要文化財「木造神像」など10件"
+date: 2026-12-16
+source: "dメニューニュース"
+url: "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX2hLZzN2QVkxRDNzamNLSUtEWVV5a2M0cmlicEFoQWo2cXpiOWNBMXNfY0xGZTk2VHFQNDVvelNwTnV5MHR6YnlTODNiOHJVc2RCTnpjUUU1NUprOFk2dHZXNXRMYS1hZHhrenMxWDJaUVJDbldzaU5VY1Zsbl9kT01hRmtVVVU5VlFfdEJFV2QxNGfSAZgBQVVfeXFMT3ZUYi1GdzZIY2hTWjR4WTRjQUR0WW0wMENMMGpseTFNTmY1cDBoakFrMnRqMmlBM2Z5SHlqUEE1UnNTN0hoQ3VaVWQ5WUFPM0Z1NkFrN051SWJua25Ma25JZkotbmRfMjM4SXJmT0E4dVNTVWUwQk1DRUNiTWFndEtvRVpCQ2pRZUl6aElqUXZxV2lHVzdzSno?oc=5"
+collected_by: gnews_bunkazai
+tier: secondary
+lang: ja
+country: JP
+---
+
+「紡ぐプロジェクト」2027年度の修理助成対象、京都・松尾大社の重要文化財「木造神像」など10件。
