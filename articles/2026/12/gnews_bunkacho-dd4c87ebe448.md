@@ -1,0 +1,12 @@
+---
+title: "NPO補遺人ディ!文化庁長官表彰 島唄・島口の伝承に貢献 麓代表「奄美の文化を次世代へ」|芸能・文化"
+date: 2026-12-19
+source: "南海日日新聞|奄美"
+url: "https://news.google.com/rss/articles/CBMizwJBVV95cUxNZWtnUWFmXzh0Sk9vai1wOFJRaXBQT2k3VUN4cWxKWG5FY195RDVQeXF3bjZvZ0VaN3FxQTZsN2hOak5UWnVVcGRhWVQ0RVVsUFlpOERXUGREN2dnVDlsV19GRC1KTHEzckQ4ckxNdHpZRkdjcU93S0FZZmhOc0JoMEdJbVhBd2FCOWRBZlpQYlcyVUZjbHh5Zzc0TXFPVWs0a3U1TWdQRzIzVmo3czRadXUxdnA3ZHBTOWxmV2JFbG12WnlOTVp0X0F6U1g5UDROZ3RXRGI5N0o1NVFLXzJXX1h5UjdtUnRmTUZ3NDY0YXFyLTlQYnlSTDdwOERQQlppOVp2d3AxN2JudF9veWxSLW0zdnp4NDVqcnIzRHR3V1NJZWxjTGd4MTFieFZFX2g3c0lhY1E4cEdWejFUbzE4NUM5Tm9ISkdkWmpvY2FQSQ?oc=5"
+collected_by: gnews_bunkacho
+tier: secondary
+lang: ja
+country: JP
+---
+
+NPO補遺人ディ!文化庁長官表彰 島唄・島口の伝承に貢献 麓代表「奄美の文化を次世代へ」|芸能・文化。

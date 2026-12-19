@@ -1,0 +1,12 @@
+---
+title: "河内家菊水丸が文化庁長官表彰を受彰! 9歳から盆踊りのやぐらの上に立ち続け「音頭取り冥利に尽きます」"
+date: 2026-12-19
+source: "dメニューニュース"
+url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUjBWUk12elNTc09DZm1URUdLM2FHQlM2VE9WSmh3OWgwNllHZnFobmpFT25XZVBjNVFpMEpWMERyX1ZTcXVoSERZWmFZdWlUN1NhT3FJX0xHN0NDcVJqbU9aUWdKenJZeXFNQjhsN2NtdEQ1U1BFd2hueWNKWVRibHRudnI1UGtQdzRua0U1cWRNZHJ3OWpiUlE4Q3NKS29seXFtbkwyUzRzNV94LW16RWJucXZwdU5kSW5Ha0VDN1dZT21oVHUxNExtVVN4bm45bUVrYmJiMUhEZG9DX0s2T3NWb3NpR03SAZcBQVVfeXFMTk95UGJBQTlxbF92amxWdDRiZnl5WTJyQlQ5WlJGRF9vLW1VTFAxcE1wU0h3azJCU1hZS0JoY0o1UmlxVi10Mk5WZktTUmlDUVhveWdZeUFVMUJyVnQzalp1TUl1blhTRTktVFJkRDJxUUJJWHFxQ3JLMEl6ckk0QTg5Z0RaUmQyVjQ4ek9mRXpTUnp4aWx5Yw?oc=5"
+collected_by: gnews_bunkacho
+tier: secondary
+lang: ja
+country: JP
+---
+
+河内家菊水丸が文化庁長官表彰を受彰! 9歳から盆踊りのやぐらの上に立ち続け「音頭取り冥利に尽きます」。
