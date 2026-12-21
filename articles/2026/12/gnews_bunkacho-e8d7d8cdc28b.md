@@ -1,0 +1,12 @@
+---
+title: "京都薬用植物園が「令和8年度文化庁長官表彰受賞」 HP国内ストーリーで同園の文化財保存技術への貢献を紹介 武田薬品"
+date: 2026-12-20
+source: "医薬通信社"
+url: "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQeUNQdkpSUEllNndzQmoyc1p2YndmOXpGYlNzN0M1TXI2eTVlODNmRHk2UGpXMEJWX25vdUVtUDhIUFAtV19LczYzWDBSeng5QkhMTVlNMUNoaUFFeVpkNEx3NHZ5Nm42V2puSHRWMTZrT3lTZHNoWkVGbHVqdGFqempMSFRHZ2xpOGpsaDNVY3BqVHFtUEdXN3NmLUF4WldKM2M5aVMtTXBqUS00cXJocHpVVzBkd19ldmdHLVcxZjQ0emdIRVNTZ2hhdDRyWmRlV1ZtSGpObnFsb1AtT253bFJSUm1MR29XSDA2TmpwdVlibUh0dl8yd3QxVGFKMHB4c3A5eVk0NWxEUDZrSVRwczlwanUtdjgySHVZT2xIaGNTelhuVVlxY194dGphci0zZExSajU0ZXBSUU9sVTdmVjZGaXlXbHJXT0xxbWs5ZDNySGRDbV9jekxsVQ?oc=5"
+collected_by: gnews_bunkacho
+tier: secondary
+lang: ja
+country: JP
+---
+
+京都薬用植物園が「令和8年度文化庁長官表彰受賞」 HP国内ストーリーで同園の文化財保存技術への貢献を紹介 武田薬品。

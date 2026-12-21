@@ -1,0 +1,12 @@
+---
+title: "保存から活用へ 国重要文化財の能舞台 「多くの人が集う場に」"
+date: 2026-12-17
+source: "丹波新聞"
+url: "https://news.google.com/rss/articles/CBMixwJBVV95cUxPalhsa2o5UWJmdG5uaHl3ZUs5Ry1FdzVEZ3plb2lVM1lJMEZOblI4cjM5VWVQdkVaWWNUa2syaWRRbzBCX0I1QXNGZjVSc2JXNDdMT1haUTNGbTFWVVMzcHk3aThWVmtRb09sazZsWEtyZ2djM0ZwTnRla1I0Snc5b25EYUhuaXJGeWFsOU5JcFFZeTcxQVBudXdpc1dncVFYY2NZSzlrdk9HN2dpNzJGSWxreUdGVkhBUmFKcWxWVmdraGdqU1lQaFV3UEJ3OFZGQ0ZzdDA3VGtHWkl1NjVlb0EzRkZVM1dtd0NSNlMtNGNmbG9KUzZLcHljaGIxQ1hhdXY4UjRVT1E2elYtbmVoMFNESW9VZ2NmWF9iRHVMYi1lbmQ3TGgzTHEwQWtreDQ1RmsxX2dlX2ZMMzQ2VGRjUF9jdVhFT2s?oc=5"
+collected_by: gnews_bunkazai
+tier: secondary
+lang: ja
+country: JP
+---
+
+保存から活用へ 国重要文化財の能舞台 「多くの人が集う場に」。
