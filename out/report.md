@@ -1,14 +1,14 @@
 # 共起ネットワーク 分析レポート
 
-生成: 2026-12-22T02:31:43+00:00
+生成: 2026-12-23T00:58:56+00:00
 
 | 項目 | 値 |
 |---|---|
-| 記事数 | 6409 |
+| 記事数 | 6450 |
 | 対象期間 | 1970-01-01 〜 2026-12-22 |
-| 共起単位数（文） | 9354 |
-| ノード数 | 568（絞り込み前 13606） |
-| エッジ数 | 927（絞り込み前 169143） |
+| 共起単位数（文） | 9398 |
+| ノード数 | 569（絞り込み前 13640） |
+| エッジ数 | 927（絞り込み前 169878） |
 
 [Gephi Lite で開く](https://lite.gephi.org/?file=https://raw.githubusercontent.com/popy48771-collab/network/main/out/network.gexf)
 
@@ -18,9 +18,9 @@
 
 | # | ノード | 種別 | 出現文数 | 次数 | 媒介中心性 |
 |---:|---|---|---:|---:|---:|
-| 1 | 飛鳥 | 語 | 241 | 2 | 0.0000 |
-| 2 | 藤原 | 語 | 216 | 2 | 0.0000 |
-| 3 | 宮都 | 語 | 155 | 2 | 0.0000 |
+| 1 | 飛鳥 | 語 | 242 | 2 | 0.0000 |
+| 2 | 藤原 | 語 | 217 | 2 | 0.0000 |
+| 3 | 宮都 | 語 | 156 | 2 | 0.0000 |
 | 4 | 職員 | 語 | 69 | 6 | 0.0000 |
 | 5 | 理由 | 語 | 68 | 6 | 0.0000 |
 | 6 | 宗教法人 | 語 | 59 | 2 | 0.0000 |
@@ -41,9 +41,9 @@
 | 21 | 交付 | 語 | 32 | 2 | 0.0000 |
 | 22 | ジャパン | 語 | 31 | 2 | 0.0000 |
 | 23 | 会議資料 | 語 | 30 | 2 | 0.0000 |
-| 24 | 歌手 | 語 | 28 | 2 | 0.0000 |
-| 25 | Eメール | 語 | 27 | 2 | 0.0000 |
-| 26 | 公募開始 | 語 | 27 | 3 | 0.0000 |
+| 24 | 公募開始 | 語 | 28 | 2 | 0.0000 |
+| 25 | 歌手 | 語 | 28 | 2 | 0.0000 |
+| 26 | Eメール | 語 | 27 | 2 | 0.0000 |
 | 27 | 地域計画 | 語 | 27 | 2 | 0.0000 |
 | 28 | 対象事業決定 | 語 | 27 | 2 | 0.0000 |
 | 29 | 会議室 | 語 | 26 | 1 | 0.0000 |
@@ -144,8 +144,8 @@
 
 ## 話題のかたまり（Louvain コミュニティ）
 
-- **クラスタ 1**（15語）: 認定こども園PTA、義務教育学校、私立幼稚園、特別支援学校、表彰取り組み等、公民館表彰、PTA文部科学大臣表彰、文部科学大臣表彰、地域学校協働活動、一体的推進、スクール、年度社会教育功労者
-- **クラスタ 0**（15語）: 島根県松江市、消費税、納付発覚、年以上未申告、円申告、未申告、納付、市内、未納、松江市、円余、公民館指定管理料
+- **クラスタ 0**（15語）: 認定こども園PTA、義務教育学校、私立幼稚園、特別支援学校、表彰取り組み等、公民館表彰、PTA文部科学大臣表彰、文部科学大臣表彰、地域学校協働活動、一体的推進、スクール、年度社会教育功労者
+- **クラスタ 1**（15語）: 島根県松江市、消費税、納付発覚、年以上未申告、円申告、未申告、納付、市内、未納、松江市、円余、公民館指定管理料
 - **クラスタ 2**（13語）: YouTube、方向け、ウェブ会議、模様、配信、報道関係者、講演資料、講演映像、無料配布中、tver、見逃す、telasa
 - **クラスタ 3**（11語）: 自律的、フロンティア、運営モデル、ファンドレイジング、持続的、繋がり合う、国際シンポジウム、集団、学び合い、継続的、協働
 - **クラスタ 4**（11語）: テリー伊藤さん、委嘱、石川県、大使、奈良宗久さん、住む、井上あずみさん、金沢、交付式、任命、小松辰雄さん
@@ -157,28 +157,28 @@
 
 ## 最近の記事
 
-新しい順に20件（全6409件は `articles.html` / `articles.csv`）。
+新しい順に20件（全6450件は `articles.html` / `articles.csv`）。
 
+- [長野 無形文化遺産登録祝い高校生が書道パフォーマンス](https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6S2NnLXdyb3BreGkxNi1aV21zMVdPRHpfamRpT2p2TXpUdDBQYVg4ZmZ5V1VGZWw5cVdSWjU4TU9UTnhlMXgyNG1lZXdPMXh3YzdSNUtJZXlkV21hQk1v?oc=5)<br>　2026-12-22 / NHKニュース
+- [紀の川市文化財保存活用地域計画が国に認定/和歌山県(WBS和歌山放送ニュース)](https://news.google.com/rss/articles/CBMif0FVX3lxTE1GdDJsZlpfbkc0SHJCNjZMOFVCMkpPcFBXN0xhOWdmdkxMWE5fTnVDUzRUSXF5R1ZkZ01ZY3dqUjBtVHpvZ3lsSGstS3NHbDNSTC14emtjSTRYQ1Z2Qk9XRWFxSVpndUhsVnE1M2w2MWtyOVlwOWpoaGlyWWQzYWs?oc=5)<br>　2026-12-22 / Yahoo!ニュース
+- [紀の川市文化財保存活用地域計画が国に認定/和歌山](https://news.google.com/rss/articles/CBMibkFVX3lxTE5BMU9ORVBNMzktOTM0ZG05T0ZIOXMtTXhzdzc1azhvS0tKaXY0VEs2WHlHZjdQeFhkOTlMRFNmLUNvNk5xWVNMOFhYWWNEZVhKOE11aV9UVjI4LV96dzFVYkNGZUljdVNILWpIakJ3?oc=5)<br>　2026-12-22 / au Webポータル
+- [滋賀県の彦根城 政府がユネスコの世界遺産へ推薦 江戸初期の建築 天守閣は国宝 2028年の登録目指して](https://news.google.com/rss/articles/CBMif0FVX3lxTE1VZFV3a1VWNmZSVUgwdE5lelpISXNXTDJ3dlpxR2Vpd0oyR2k3a0lhckxoYUdSekE3akhGeXZOeXBQTkNzZ1Nuc1k4RUdUbEVod3I4Y0pDR3dCSXBRck54S2RVblBNZlpBajV5TTJKUks0MmV3aElBaGNXbVhKME0?oc=5)<br>　2026-12-22 / Yahoo!ニュース
+- [滋賀県の「彦根城」世界遺産への推薦を政府が閣議了解 「世界的にも顕著な普遍的価値」](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1IUFUzazAyY2NCLTREOThjLThQaVMwYTJvdDdka2sxVnpZdjNwNnBidkNkVnRtVW8tTVdodmhsa3ltRkY4WDRXYXpORkRtUThrZHU5NjVfVVQ?oc=5)<br>　2026-12-22 / 京都新聞デジタル
+- [海南郡、全国マニフェスト文化政策評価で2部門受賞](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SZTNVU2doNEFmSm1paktiWllaNXc3d0JSOW5fVXhza1o1TmhmYlJuTkFiWXFVWFdCemhPR0cwbkhvNWFlblc1RTBFMElBamJwMjEyT2ZZeFFUQQ?oc=5)<br>　2026-12-22 / 亜州日報
+- [書道、ユネスコ無形文化遺産登録 筆や墨、手書きの伝統評価](https://news.google.com/rss/articles/CBMie0FVX3lxTE5fanR5dWZuVzgxekxUc2Z5Sm5uZEZNU2p3VllTdWZDdnNpWC1YMXRiVkNQM1MydU1rUEYzMVRQSW13ejRhZ3VGMDFQZTdCa24xMmpTbHVLSl9uNTJreUZUUjJPbVdGSW1JZ1VMc3JHSjYtdmZZV1kyVTVURQ?oc=5)<br>　2026-12-22 / 山陽新聞
+- [日本の書道がユネスコ無形文化遺産に登録 書道家が沖縄県に普及に向けた協力を仰ぐ](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SZ3N1elYyRGJxMENIc3ZhZW41VnVBYXo3bFVRUFVneEk1Q2JRZWlUcG1IallJSjIySzZaZlVfQzZEaTVrMU9KSW1DU3JKTHpYWFJ0VU5YUUk3QQ?oc=5)<br>　2026-12-22 / QAB 琉球朝日放送
+- [政府 「彦根城」を世界遺産推薦へ](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GUGI2MzRFUFU3Y0xrdnVDdURWSHlBLVk0dVF2VHMwNHo1cUd3Vno5YXp0MmN5aWpXdThUZDNUQjZ0alBFMlVnMFQtWjdBOE15TUVqYjM1OTlPa2locnRB?oc=5)<br>　2026-12-22 / NHKニュース
+- [彦根城推薦を閣議了解 世界遺産28年登録目指す](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FM1o5dHJMNG9zVUxsRmVxb1dMb0pUcVdHT3FvWC1xc1FGc2tSbWJrZ01LTU1DYXNyNURPVmZMMXhmbzA4Q3JZQV9XVQ?oc=5)<br>　2026-12-22 / 北日本新聞webunプラス
+- [彦根城の推薦を閣議了解 世界遺産、28年登録目指す | | 全国のニュース](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9kV010MHBYREw0SkVxbVJCMldoWVZmN2xzZkNRX0xtZXZLbEY2Yl9zU2I0dHVSY3FINzhnNnBZTS0wRFNGUnF3c1RScHBQam92VWZHQkx3?oc=5)<br>　2026-12-22 / 佐賀新聞
+- [彦根城の推薦を閣議了解 世界遺産、28年登録目指す (2026年12月22日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NZldGQWZCbUxEWmNlVi03VXo1N2lnbGYzd0V4WVJZNzliSjQ3YVg4RjhqT3NqSTNWR193OHFLSklQV0dVdHZaODhCREZIUEF1cjJ4OHl0OGJEM1VnX0E?oc=5)<br>　2026-12-22 / ライブドアニュース
+- [彦根城の推薦を閣議了解 世界遺産、28年登録目指す](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtUE1iUTVzZkxyaUJDY0lmai0yOElPclFia0M5Yml0NTBfZkNQaTFoSWdKYUpEaDIzMmMzcGR6X0JmTDJoYzVWQmJZdzc0OHpHemk4WGdtQndOcjNzZkE?oc=5)<br>　2026-12-22 / 新潟日報
+- [彦根城の世界遺産推薦を閣議了解、市長「いよいよ日本代表に」 滋賀県知事「価値発信へ全力」](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QY1FHSmY5VmV4N3ZVT0Q5NXVBSG1pd2xiTmdPVEpxYzRsZ29QenpVNkY0VEJIMjhOTVM4NWVwN0lSekpXa00zdlZ1MmNwN1JUUGNnRTBCc3Q?oc=5)<br>　2026-12-22 / 京都新聞デジタル
+- [彦根城の世界遺産推薦を閣議了解(共同通信)](https://news.google.com/rss/articles/CBMif0FVX3lxTE8xV3lUeV9vdUliemhmNTdrSlhNYVVuaTR3U3ZOY01CTFVzV0l6UTNJOXkwaFRzckNESXU4MVFYRzU5dlJ6N21iTE43NFlCNnYtYVRZMHFHbkYwb2hLb2thalZYYUtyclllaXlFY0M4RWRBNlpwSU1wRXNXRVlRaVE?oc=5)<br>　2026-12-22 / Yahoo!ニュース
+- [彦根城の世界遺産推薦を閣議了解 「大名統治」の価値示せるかが焦点](https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFTno5SXNHNjBfSzlCdDNwWU00aXV3RVZld2ZkWkJiaUFjTjBKMnBraHVabHJ1a3pVYS1ra1BtdzA2d1NRTkd5Z0VCbkZfcUYzMWNLZlp5b3JEdmFyUVlFazNqZUdUQ0U?oc=5)<br>　2026-12-22 / 朝日新聞
+- [彦根城の世界遺産推薦を閣議了解](https://news.google.com/rss/articles/CBMiXkFVX3lxTFAyT2VKSjVtaWhlejExOUhfeWRjcjhoTXdnVVdtRmg1OTNlNTFPeklPVnpwd3p4ajZVMFl6OVlDcWRJVTZOb2VWWXUyekhlTEtwR09sdElDLVhmQk5vV3c?oc=5)<br>　2026-12-22 / 沖縄タイムス社
+- [彦根城のユネスコ推薦を閣議了解 政府、世界遺産に28年登録目指す](https://news.google.com/rss/articles/CBMibEFVX3lxTE5GeWJRN1J0MkM0NVpaNmQ5ZWVCY2F5ejQ5UUtzaWUyUjRJR1c2NlFCTk0yM0NFVWluU21xTmE3ZnVlU1BxZ1k5bnYyV250Nk9YSjJZci1ORmlKV0F5UHJWeDU5eDJTNkctQ1ZyWg?oc=5)<br>　2026-12-22 / 日本経済新聞
 - [彦根城、世界遺産に推薦へ=政府、28年の登録目指す](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPbE0xQVJXX05oaWtLOGtrMEpvWk03LTNUYjU1ekNNaGdQdUtqZllVUmhDWFlhVVpPemlEdHJBc3pjbDY3VUpnNnVvUzZNMnhTY3ZSaw?oc=5)<br>　2026-12-22 / 時事通信ニュース
-- [【速報】滋賀・彦根城の世界文化遺産推薦を決定 2028年の登録目指す きょう(22日)の閣議で了解](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zN3k4Q3lad1lhQi1tcW1vTEdueGJNSHNLcnBVYlRiWjNjSmhBVmNDRF9WQWpvcDdEbXY3YUVQd0pDYjY3U2R5bWpQSm5Gck5odU5BVC12ZzRCOGg2?oc=5)<br>　2026-12-22 / Infoseek
-- [「彦根城-徳川期日本の地方統治拠点における大名による統治システムの物証-」 の世界遺産登録に向けた推薦書正式版をユネスコ世界遺産センターに提出することが閣議了解されました](https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94480201.html)<br>　2026-12-22 / 文化庁 広報・報道・お知らせ
-- [福沢一郎(群馬・富岡市出身)の画業、5つのキーワードで振り返る 富岡市立美術博物館・福沢一郎記念美術館で収蔵品展](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MbXgtM0pLS2l5WHJvYWxybG1wSEFmcnJfTll2SUdLZEVtS1RhQ21lZURfblVCeEJGSDF3Um1YQm1LSWpnS2hodmlEZFFxODU4Y25VS1p6VEl1dw?oc=5)<br>　2026-12-21 / 上毛新聞電子版
-- [書道のユネスコ無形文化遺産登録、仲間と祝う 木曽・開田書道教室](https://news.google.com/rss/articles/CBMiZEFVX3lxTE11dEJxVkxxVXROQXliVXYzbzZfSGNaUWM1cWpuMEJCN0M5Qnd5bGdlMksxZHFzVDhvcktsblF2M2ZnUG9BbWRyN0d2WVdUcFBaNVBuYmZDQVhJaTgzWTUydmdlU18?oc=5)<br>　2026-12-21 / 市民タイムス
-- [文科省、社会教育・PTAなど4分野で大臣表彰](https://news.google.com/rss/articles/CBMiZkFVX3lxTE80RFZ5UGdkV2pjd1NfY1hRdmphd1JjS0VfQmlaZ3h0RTdiZVpwX3ljU3Z0bkRWN2FsOW9xWV9hRU1Jdlh0OS1GZFNYUDdQR0pxUEh1WVo5bmRtRjhNZkhLR1hlclBDZw?oc=5)<br>　2026-12-21 / リセマム
-- [広島の世界遺産30年 未来へともす 平和の祈り 原爆ドーム周辺 登録イベント](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hZzVUTTltenp3MDBKZ1BJb3dhcDQxeWR5aV9KSFZRNVdWbE9MZkhzc3dWUjd6WHFBUkFiY0RoUUhyNGlSUkpwRVRfTnpMUEgyRmdYMUgtQQ?oc=5)<br>　2026-12-21 / 中国新聞ヒロシマ平和メディアセンター
-- [広島の世界遺産30年 原爆ドーム登録 薄氷の交渉 被爆2世の元外務省職員回顧](https://news.google.com/rss/articles/CBMiV0FVX3lxTE04TGdBdHl1TjdYdXVsQ3VvaU5SbDhzbDZJQ3lfck02RFJMZVg4TEdPWFNtcU0xRmxUMXhwZVVsalB0T18xN19YZEFIdS1NTTUwZjVVcElJNA?oc=5)<br>　2026-12-21 / 中国新聞ヒロシマ平和メディアセンター
-- [原爆ドームは「惨禍の証人」 中区 世界遺産30年で記念講演](https://news.google.com/rss/articles/CBMiV0FVX3lxTFB5eWtDQlBHNHhGZjBXT2gxVzNTR0Y5MmpFRkszZi1LbHVFZF9saEVkV2tueDBVSERyelM5U0syMkFJSGIwTnFaeWJXdXBLUzVMbVJaaTY0RQ?oc=5)<br>　2026-12-21 / 中国新聞ヒロシマ平和メディアセンター
-- [世界遺産30年!原爆ドーム周辺【広島の懐かし映像大連発】](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBjNkZwU2R1U29HY1RVdWtEQWRvbTJ0Mkh4U0NXZ1hyY2FVLXdXSlFLZFk2czV3aVd2V3ZNRk5rWmpiM3N0aGNudzY1UQ?oc=5)<br>　2026-12-21 / TVer
-- [ユネスコ無形文化遺産「書道」登録を受け、株式会社レノアスが生成AI時代のBtoB新規開拓戦略を解説する特設ページを公開](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBGY21WQ3hlMm56UlRscHVxc2dGdU5uUUtSYlNzZ2RwN1BlWFZWS3h6aXFIWk5WUThoTjlNY3N2MjhkaUUtRUZiMldzbWE1N292cWZXY2RKNXpwSFE?oc=5)<br>　2026-12-21 / 共同通信PRワイヤー
-- [スーツケースリユース「ReCase」、浅草文化観光センターへ導入!浅草・雷門前にスーツケースの回収拠点が誕生](https://news.google.com/rss/articles/CBMickFVX3lxTFBDZzdxSEJFSEMwU0hacXlISFF1eU5zcjFBdHlYZU5lcUFYWnlEeTkwN0R5NC15c2xzWlBCNVdjeS10WUtZc1VBSmdSVFlmVEtrZ2wzOVAxR296aHNnVUxQbzNjUjR4ZF8tLURkWUJyd2dqZw?oc=5)<br>　2026-12-21 / Infoseek
-- [【中学受験2027】速報11・12月実施の入試「時事問題」原油高騰・ナフサ不足・世界遺産・酷暑日など](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FemZkYlNZSlcwOHdqbmNQSU03VWdQNXhIdUhwOE0zOHMwTFRPSFZjVXozXy15aU5KRkZzb0xnTkt1bFU0V0hkRDFoU2FoOURGaXoyaVBoUGpyRERG?oc=5)<br>　2026-12-21 / リセマム
-- [【お城EXPO 2026レポート】大日本印刷、デジタル技術で文化財の魅力発信 高精細複製や体験型鑑賞システムを紹介](https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RUR0TGRvYW9TdnhGQ2lyMHhpSU02cEZrSmVkUlNMaUhNZUJBRWc0TEtWUmM4aUkwSnE1X250SHh6SEhHNm1ZdE83UGlIZ2EwVUs0Tk5vNS1ncllicVE?oc=5)<br>　2026-12-21 / 電波タイムズ
-- [「真庭書道展」創設 地元書家ら ユネスコ無形文化遺産登録記念 来年2月末まで自由課題、手紙作品公募](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oVXpQSkozand0cnpnN3ZsSFd6dC1NU204ODdBS3dxcGFMUFJGOW02eExKNHJaR1Fwa1poMzdjWU5YOXh2OUxZaWxORGEya1YxNGc?oc=5)<br>　2026-12-21 / 山陽新聞
-- [12月定例倉敷市議会を振り返って 新中央図書館運営など議論 配架や整理に指定管理](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oeHZnVW5ja3JLX2V3SjJaS1NQcDJHQzJ1cXZ4Q3lnRjZvdFc2SDVYLWcweWRrUGpQUmlOaFd2Vm9KaDBQSXpxWXdxTE0tSTBKQUE?oc=5)<br>　2026-12-21 / 山陽新聞
-- [12月24日、25日は糸島市役所で♡糸島市文化芸術推進基本計画の策定により、今年度から、いろん...](https://news.google.com/rss/articles/CBMiX0FVX3lxTE90ekhGVm1mLVhTNks3YVJwRTM2c0x6d3JoRG1GVE9iRzNOZUZDdDJrRGg4bWR0X3dHLVVhbUUwV2JGZ2xlMjFDX0ZyWklDRUtZT1l4cVBOc2lkVHJNQXM0?oc=5)<br>　2026-12-21 / 選挙ドットコム
-- [高校生が書道パフォーマンスで「書道」のユネスコ無形文化遺産登録を祝福](https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zcG1EbnJDdGw0MmkxX2phMW1KTkc3V0M4b2NYU0RYcWw2dFNrdFVVYU9ZTWRjVTNnUjdHNGVoSzZTUkNjaHJVa2E3c3VXQQ?oc=5)<br>　2026-12-20 / FNNプライムオンライン
-- [飛鳥・藤原の宮都 世界文化遺産登録で観光客大幅増](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tMjBtVkM3b2wtbzVrdExEZUhxWmNrSndIeGlDMFI4QTA5eEpRSkNuVFdQR0RXam5xemtsS2tMRUc3MERETGhtTTlPRC1LcHA5R3lfeDRObHdTYXg3T2lJ?oc=5)<br>　2026-12-20 / 選挙ドットコム
-- [能代市出身の赤塚さんに文化庁長官表彰 映画美術監督、現在も第一線](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kVzI5S2ZZUzA0Q1Vkc1hFcV9Pc2hNTmNyc3NJNFdfdk9SREZJc21FOHRmdDRHZ3BDaUFnbE9JTnVmdEJTbHFF?oc=5)<br>　2026-12-20 / 北羽新報社
+- [彦根城、世界遺産に推薦へ 政府、28年の登録目指す](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xYjBDeHdBM2NtSHJMdjQxcnAzWXRDZURaOEtISFZ0MENBUHhmN19Zb1VKdnRLc0N6ODhfMDlISGZLeVRsdVlyMGdPRS01N0lXNkpmaDhHV1NDTC1wbldKR1NxUQ?oc=5)<br>　2026-12-22 / 時事ドットコム
 
 ---
 
