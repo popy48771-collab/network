@@ -1,0 +1,12 @@
+---
+title: "【遊技通信web】パチンコ・パチスロ業界の専門情報を配信"
+date: 2026-12-25
+source: "遊技通信社"
+url: "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOZjg2YWdubWNSZzRVNmk4dkx0LXFVb0kxdlBTNWsxRVcwZmNvdW1Qd2pLSDFFN1B2TF9xNml1NEo3RklrRWZvdXp6U0dLaVM1anRhV2JFSUtITHdfbUVFM0NXTWU3MDRFVl9EbDl2V3ZQaGgyQ29OS2E3RXVsd0ZTTjFYS3oySERiQXR5WHF1TlA5MDhscFo3Ry1xOXlCR2ZZOV9lOC1fWG9yMHVDN25TVnRLM0FWVFExU01XdE4yWW9rdEw5RlI3Vm12N2N1Wm96am5DNGZtV0pwTFZWTExzakVJUHlPLTRjZWstaE1VMWZIbUJnMnA0MFBhb1JrVGRfSmRIeWloWEs5M2hYamZQeV9LRTZmOWdsdkNYZ3h0aURhcWszN3FvY3ZtSmNVZmZ1OElweEpRZ3ZkenZKQ2ViMmE5c3Z5Y1FYN0xldkpQMTQzbUk?oc=5"
+collected_by: gnews_artscouncil
+tier: secondary
+lang: ja
+country: JP
+---
+
+【遊技通信web】パチンコ・パチスロ業界の専門情報を配信。
