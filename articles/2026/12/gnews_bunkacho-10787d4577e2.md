@@ -1,0 +1,12 @@
+---
+title: "STARTO社、NEWS加藤シゲアキ出演の動画紹介 チケット不正転売防止啓発動画、文化庁と協力"
+date: 2026-12-28
+source: "dメニューニュース"
+url: "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaUVfWFNPUmhvb3FlOHhpaFFaVlEwZVJDaGFQdl9uaDFzamR4Tm5QckNEbkhDXzl6cEczQWtJUVpuRGRnTW5OQldIVmZUMEthOE54c3dVajVBNkpZVUQ1MklhNHRyb2lud0VmYmZIZDctdmhOOThtV0xIRnhTal9rS9IBhgFBVV95cUxQSWJvVk1HT2VKTTR6S0NWc0FXYkJ3MDY2dVJtSzVxVnNJZ05zaWZjUmF2WlZGME02bGpJcWFOdHFhTHJDNENrMnZZcGVLX2lCNV9sUmEyWlRGb1lzWHJWU3dNSTlQOXFkOXNmeUVmNE9FNGQ1V0h5YkEzSkotUFBPRjNGUW1qZw?oc=5"
+collected_by: gnews_bunkacho
+tier: secondary
+lang: ja
+country: JP
+---
+
+STARTO社、NEWS加藤シゲアキ出演の動画紹介 チケット不正転売防止啓発動画、文化庁と協力。
