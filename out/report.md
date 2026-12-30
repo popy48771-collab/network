@@ -1,14 +1,14 @@
 # 共起ネットワーク 分析レポート
 
-生成: 2026-12-29T03:27:05+00:00
+生成: 2026-12-30T01:45:26+00:00
 
 | 項目 | 値 |
 |---|---|
-| 記事数 | 6627 |
-| 対象期間 | 1970-01-01 〜 2026-12-29 |
-| 共起単位数（文） | 9758 |
-| ノード数 | 568（絞り込み前 14027） |
-| エッジ数 | 916（絞り込み前 175093） |
+| 記事数 | 6645 |
+| 対象期間 | 1970-01-01 〜 2026-12-30 |
+| 共起単位数（文） | 9777 |
+| ノード数 | 568（絞り込み前 14060） |
+| エッジ数 | 915（絞り込み前 175560） |
 
 [Gephi Lite で開く](https://lite.gephi.org/?file=https://raw.githubusercontent.com/popy48771-collab/network/main/out/network.gexf)
 
@@ -18,9 +18,9 @@
 
 | # | ノード | 種別 | 出現文数 | 次数 | 媒介中心性 |
 |---:|---|---|---:|---:|---:|
-| 1 | 飛鳥 | 語 | 243 | 2 | 0.0000 |
-| 2 | 藤原 | 語 | 218 | 2 | 0.0000 |
-| 3 | 宮都 | 語 | 156 | 2 | 0.0000 |
+| 1 | 飛鳥 | 語 | 244 | 2 | 0.0000 |
+| 2 | 藤原 | 語 | 219 | 2 | 0.0000 |
+| 3 | 宮都 | 語 | 157 | 2 | 0.0000 |
 | 4 | 職員 | 語 | 72 | 6 | 0.0000 |
 | 5 | 理由 | 語 | 70 | 6 | 0.0000 |
 | 6 | 宗教法人 | 語 | 59 | 1 | 0.0000 |
@@ -112,26 +112,26 @@
 
 | # | ペア | surprise | 直近NPMI | 以前NPMI | 新規 |
 |---:|---|---:|---:|---:|:--:|
-| 1 | 商業用レコード — 次使用料 | +0.956 | 0.956 | 0.000 | ★ |
-| 2 | 商業用レコード — 伝達 | +0.949 | 0.949 | 0.000 | ★ |
-| 3 | 次使用料 — 伝達 | +0.908 | 0.908 | 0.000 | ★ |
-| 4 | 身分証 — カード | +0.252 | 1.000 | 0.748 |  |
-| 5 | 周南市文化会館 — 事業費 | +0.242 | 1.000 | 0.758 |  |
-| 6 | ウェブ会議 — ライブ | +0.219 | 1.000 | 0.781 |  |
-| 7 | 方向け — ライブ | +0.219 | 1.000 | 0.781 |  |
-| 8 | YouTube — 報道関係者 | +0.213 | 1.000 | 0.787 |  |
-| 9 | ホームページ内 — 会議資料 | +0.174 | 1.000 | 0.826 |  |
-| 10 | 模様 — YouTube | +0.152 | 1.000 | 0.848 |  |
-| 11 | 模様 — 報道関係者 | +0.152 | 1.000 | 0.848 |  |
-| 12 | 祝日 — 月曜日 | +0.147 | 0.920 | 0.773 |  |
-| 13 | 確保等 — 中核 | +0.136 | 0.891 | 0.754 |  |
-| 14 | 氏名 — メールアドレス | +0.133 | 1.000 | 0.867 |  |
-| 15 | 専門人材育成 — 確保等 | +0.127 | 1.000 | 0.873 |  |
-| 16 | 強化基金 — 年度補正予算事業 | +0.124 | 0.939 | 0.815 |  |
-| 17 | 文化芸術活動基盤 — 年度補正予算事業 | +0.124 | 0.939 | 0.815 |  |
-| 18 | ウェブ会議 — YouTube | +0.123 | 1.000 | 0.877 |  |
-| 19 | ウェブ会議 — 報道関係者 | +0.123 | 1.000 | 0.877 |  |
-| 20 | 方向け — YouTube | +0.123 | 1.000 | 0.877 |  |
+| 1 | ジャパンレッド — 高梁市 | +1.000 | 1.000 | 0.000 | ★ |
+| 2 | 発祥 — 高梁市 | +1.000 | 1.000 | 0.000 | ★ |
+| 3 | 身分証 — カード | +0.251 | 1.000 | 0.749 |  |
+| 4 | 周南市文化会館 — 事業費 | +0.241 | 1.000 | 0.759 |  |
+| 5 | ウェブ会議 — ライブ | +0.218 | 1.000 | 0.781 |  |
+| 6 | 方向け — ライブ | +0.218 | 1.000 | 0.781 |  |
+| 7 | YouTube — 報道関係者 | +0.213 | 1.000 | 0.787 |  |
+| 8 | ホームページ内 — 会議資料 | +0.174 | 1.000 | 0.826 |  |
+| 9 | 模様 — YouTube | +0.151 | 1.000 | 0.849 |  |
+| 10 | 模様 — 報道関係者 | +0.151 | 1.000 | 0.849 |  |
+| 11 | 祝日 — 月曜日 | +0.145 | 0.918 | 0.773 |  |
+| 12 | 氏名 — メールアドレス | +0.133 | 1.000 | 0.867 |  |
+| 13 | 確保等 — 中核 | +0.132 | 0.887 | 0.755 |  |
+| 14 | 専門人材育成 — 確保等 | +0.127 | 1.000 | 0.873 |  |
+| 15 | ウェブ会議 — YouTube | +0.123 | 1.000 | 0.877 |  |
+| 16 | ウェブ会議 — 報道関係者 | +0.123 | 1.000 | 0.877 |  |
+| 17 | 方向け — YouTube | +0.123 | 1.000 | 0.877 |  |
+| 18 | 方向け — 報道関係者 | +0.123 | 1.000 | 0.877 |  |
+| 19 | 強化基金 — 年度補正予算事業 | +0.121 | 0.936 | 0.815 |  |
+| 20 | 文化芸術活動基盤 — 年度補正予算事業 | +0.121 | 0.936 | 0.815 |  |
 
 ## 文化施設・政策と結びついている語
 
@@ -144,8 +144,8 @@
 
 ## 話題のかたまり（Louvain コミュニティ）
 
-- **クラスタ 0**（15語）: 表彰取り組み等、公民館表彰、認定こども園PTA、義務教育学校、私立幼稚園、特別支援学校、PTA文部科学大臣表彰、文部科学大臣表彰、地域学校協働活動、一体的推進、スクール、年度社会教育功労者
-- **クラスタ 1**（15語）: 島根県松江市、消費税、納付発覚、年以上未申告、円申告、未申告、納付、市内、未納、松江市、円余、公民館指定管理料
+- **クラスタ 1**（15語）: 表彰取り組み等、公民館表彰、認定こども園PTA、義務教育学校、私立幼稚園、特別支援学校、PTA文部科学大臣表彰、文部科学大臣表彰、地域学校協働活動、一体的推進、スクール、年度社会教育功労者
+- **クラスタ 0**（15語）: 島根県松江市、消費税、納付発覚、年以上未申告、円申告、未申告、納付、市内、未納、松江市、円余、公民館指定管理料
 - **クラスタ 2**（13語）: 方向け、ウェブ会議、模様、YouTube、報道関係者、配信、無料配布中、tver、講演資料、講演映像、見逃す、telasa
 - **クラスタ 3**（11語）: 自律的、フロンティア、運営モデル、ファンドレイジング、持続的、国際シンポジウム、繋がり合う、集団、学び合い、継続的、協働
 - **クラスタ 4**（9語）: 採択先、年度補正予算事業、専門人材育成、コンテンツ制作、確保等、文化芸術活動基盤、強化基金、中核、クリエーター支援基金
@@ -157,28 +157,28 @@
 
 ## 最近の記事
 
-新しい順に20件（全6627件は `articles.html` / `articles.csv`）。
+新しい順に20件（全6645件は `articles.html` / `articles.csv`）。
 
+- [ニンビン省:文化観光分野における人材の質の向上。](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeXF5V2ZuU3h4MUlXczdvOVg2Ym9IdXdHYW5kYVJPcGJaZm1QT2x1cmZfMEEtLVEzY2E1Z1Z4WDJDU0hPUzV4djNSaDdDVVFjSTlSRWZPQWE3RkdIdXY2dThoQVFFV2V2aC10b3VVMlY4ZHBjNG1uTl9LR19lcjViOS1FMnl1aFotSE9KWE1Oaw?oc=5)<br>　2026-12-30 / Vietnam.vn
 - [韓国コンテンツ産業の進化と文化政策の課題 城西国際大学・ 黄仙惠教授が日本記者クラブで講演](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBURzJOcFlXOFA3MVpuOTRWaE5WSjVyU3BaSlgxM3lxWGszamtvOFA5VjlKU1BncnVJcnN4MWdwczZrTEFDdDA4RV9yVlZuWnoy?oc=5)<br>　2026-12-29 / 風傳媒日本語版
+- [四国遍路の世界遺産登録へ、遍路道を一斉点検 高知県など4県で2027年2/23にウォーク 参加者募集中](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RZjZDZ3RSS04zekdjU0pmV3lnMTBFenh2d0daQ0NsQXZqdnNHSHhXUHRxTGhnZHcyWHlTWHZXOHJXUC04NGZCZllrR0JtcHBhTnNNWHdhUUk3TnQ3REZv?oc=5)<br>　2026-12-29 / 高知新聞
+- [合併後、村の文化センターはどのような姿になるのでしょうか?](https://news.google.com/rss/articles/CBMicEFVX3lxTFBfNDFKSF9oV2VsbXpjcUgtY0lZbjV3TFczMjdsZ05UbzU3WEt0T0JUeENaVWliY0tmejgtLXBhZDY0dTZmNWQyVUhLV05yclhWLXdaVUNJd0c2a1FObTNjd3FvV1ltWnlGbnRtbkxKY1o?oc=5)<br>　2026-12-29 / Vietnam.vn
+- [北海道:自家ブドウのみ醸造評価・・・文化庁長官表彰した余市町の落さん :地域ニュース](https://news.google.com/rss/articles/CBMidEFVX3lxTFBFeFgxWXdXbFNZTU1jbXA2YWhGOHU2Rkp6dDVrOXBQdzJKanFMYWdzZ0xXemJNVFRVMUI3NkpSQlVMZWktZUFCbnFXUzg0RXBVNXR1dk5teldKX1pCSlA5SElvTnB5Q0lteGx2VjZSMF9WZGt4?oc=5)<br>　2026-12-29 / 読売新聞
 - [令和8年度 文化庁首都圏伝統工芸技術作品展等開催事業 工芸のかがやき ―茶の湯に生きる伝統技術の現在形―2027年1月19日(火)~30日(日)、東京・高輪で開催](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BZ3JQekt0R3dsQmtHd2hYS2V6bXY3LW5QeXh6T0FOaXVzSnhiRnEtZzFXXzBFSDBzcm1FVVNka0h5bVA4bTBiMUhZbHRhLWp2c05vOTBwSHVOcGtLMGxz?oc=5)<br>　2026-12-29 / 千葉テレビ放送株式会社
 - [令和8年度 文化庁首都圏伝統工芸技術作品展等開催事業 工芸のかがやき ―茶の湯に生きる伝統技術の現在形― 2027年1月19日(火)~30日(日)、東京・高輪で開催 | 株式会社クオリアート](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SLWVuZUVrOWxYbjlwVFUyZmxFSVdUWFE0dGxSWUYxVjRxWDZwazluLWlOWTVIZVhPWHc3VGxiamVOWWV6dGxPb05MZHFnZw?oc=5)<br>　2026-12-29 / アットプレス
+- [ソウル市「漢陽都城の世界遺産登録取り消しも検討」...国家遺産庁に法・制度の改善を要求](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBZVNwblhyZG1veHp4T2VXN1plUFlydHp5dzhzNm1qQXppaU1mS1JFVEhuUjRRS1JuTkJCdHBrcmdTYjB0TWJ3ZXJCVFNmVGFvVHJGQThR?oc=5)<br>　2026-12-29 / 매일경제
+- [ソウル市、国家遺産庁に規制緩和要求...漢陽都城申請撤回も](https://news.google.com/rss/articles/CBMijgFBVV95cUxPSmMyaDFEaEtKYk5Wa1RvYkRod0Y0VXBzM3F5WkJRT0pxbU9iSTl0TnVqMVhSYmE1SHFFY2dGSDVURERXajZlcmV2MDhTcTBGSnVlcHRZVUtKUXRzakZnV2hCQXJfMGpDQ05LT0hEbWZkWndySnhqbF8yU2ROZVpuSmp0eHNlUkVPLUFQMXRR?oc=5)<br>　2026-12-29 / 조선일보
+- [【回顧2026】阪神のセ・リーグ連覇や現職首長で初の「産休」、「飛鳥・藤原の宮都」世界遺産登録...関西のニュースを振り返る(下半期編)(読売新聞オンライン)](https://news.google.com/rss/articles/CBMif0FVX3lxTE56VldpYXF1T0J5dEZ2aHZ1bXdBZGJ3QmhQSzFLRDdwYjhNaDdXSUpnQWRuZ1NmMjBBbHRSazFQUjIwSXAtallIZS1pSDQ4a0UtUjdiNzVrWEFrX0hYaThDTHBUTVZBYTVQVTVFRWhwVW9LTzB1TnNHYmxHdDVpeVU?oc=5)<br>　2026-12-29 / Yahoo!ニュース
+- [【JAF和歌山】世界遺産・那智山青岸渡寺でJAF会員優待開始](https://news.google.com/rss/articles/CBMia0FVX3lxTFB6Y3JiU2x4RU5jSXh5aUdnUjA4emtTclBJa0FmMEhESzlEQjAwY2dJZW9ha2xhTU9xS1VNMHRlVEIxNlZDNHd5b0FDdkw0d2Nyc3FydXJBM2JwUGVIT2VOQ3BTQkdvczZNaVd3?oc=5)<br>　2026-12-29 / PR TIMES
+- [「80歳近いが、まだまだこれから」 文化庁表彰の俳優・高坂さん、北秋田市長訪問](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBwWmRSeTJJci1laHJsMm5ESHVnY3NPV2JHaURVcHpWcHJCVGwwVVNrY2xGbTlaLXNvV0ttVFBKWGRYeGpHUFhwaTlhc3dXXzJfcWNiWE9qOG55NXdPamtKQzZn?oc=5)<br>　2026-12-29 / 秋田魁新報電子版
 - [(府中市 くらやみ祭り)東京都の指定文化財「くらやみ祭り」の保存と継承を・・小山くにひこ都議が東京都に要望(府中市議 ゆうきりょう)](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5PUS1hNWpDNUlITHlfOE8yYm5RTXgxT2g4ZGxDem1RRXpsaGNxdDgxM0kxdzdoUkRscElvNkFPN1ZNTE00OXdSV1ptZ2s3UQ?oc=5)<br>　2026-12-29 / 市民派無所属 府中市議会議員 結城亮
 - [第3期文化施設部会 博物館ワーキンググループ(第6回)を開催いたします](https://www.bunka.go.jp/koho_hodo_oshirase/hodohappyo/94479801.html)<br>　2026-12-28 / 文化庁 広報・報道・お知らせ
 - [書の継承と道具の保護は、未来への使命 ユネスコ無形文化遺産登録 書の力](https://news.google.com/rss/articles/CBMijAFBVV95cUxNelYySWVGX203ejRNaHY2TWhLOUNnaVgySURVRkdXUWpqVkNXcVlXWXVNV2dUTE5fWlExNmF4MHNxd3ZINms0eDlIaTBiMG5qWklZTWRmcHlrdEhDSnNheGJwcFVRT2ZWV3ZLUDN3U1FRNUZfejQ2enljaVZPbzRvSGJ6aHRRWnVSbmpkdg?oc=5)<br>　2026-12-28 / 産経ニュース
 - [日本遺産認定「ジャパンレッド」発祥の地 弁柄と銅の町・備中吹屋 「認定継続」決定 岡山・高梁市(KSB瀬戸内海放送)](https://news.google.com/rss/articles/CBMif0FVX3lxTE1wdVpkMF9fUFM1aVM0dHlqdFpudU9LbmV5Nm1YaWtUZmRBd0lkZWlsRzBUZEotd1hxTWp6UkMtZmE4YV9YOWRrWHZ4RUt1Z3JFWGZvR09SdE4zNUNnWjlQZ0RZeVBHR0RBY05PN05kZEpfMXoteFQtSHRMX1ZIcUk?oc=5)<br>　2026-12-28 / Yahoo!ニュース
+- [日本遺産認定「ジャパンレッド」発祥の地 弁柄と銅の町・備中吹屋 「認定継続」決定 岡山・高梁市 (KSB瀬戸内海放送)](https://news.google.com/rss/articles/CBMijgFBVV95cUxOTjdsTF94NXJ3ajFXeUdpblJKSzJIaTQyWEItSEdKV3IxUENpQmw4c3pLVGV6Z2pUYkpiOFJVX0o0TnpGMlhMM3RyZmlQcnhNcFhIcHQ1MkZQR1NsQkNPRm9iLWtEcG1QRzVVeTNXUU5jOWdLcjlERW5BSnFWdEQwSjRZSl9uWTNzN25peUdR?oc=5)<br>　2026-12-28 / Yahoo!ニュース
 - [日本遺産認定「ジャパンレッド」発祥の地 弁柄と銅の町・備中吹屋 「認定継続」決定 岡山・高梁市 (2026年12月28日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE14QjhCUkVmd0l4SHlnWC0xUS05dE11bmE1Y3NZbGRLclpaLXItUnZRUU1MbEx6djhpcDJHNVJUOXNrM0RPVm9VMHdkQkEtV3NqUGxYcUlPMVBrS1JfRnc?oc=5)<br>　2026-12-28 / ライブドアニュース
 - [日本図書館協会(JLA)、「図書館における指定管理者制度の導入等の調査について2024(報告)」を公開](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5aaUFUa2FYWl8wX09xQkdMSEJKenEyS0JrTkV3TTVueGtCemRPS1F0Rk82V2dZcXlKS1BlQWllWmRUTGJrc25HQUo5ZDc?oc=5)<br>　2026-12-28 / カレントアウェアネス・ポータル
 - [文部科学省総合教育政策局日本語教育課任期付職員(専門職)の募集について](https://www.mext.go.jp/b_menu/saiyou/sonota/1422427_00030.htm)<br>　2026-12-28 / 文部科学省 新着情報（文化関連のみ）
-- [文化財と歴史的景観の保存。街の記憶を次世代へ│柴田けんじ│新宿区](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5NYVJQRkZ0QVJkald0blF2X2pYOFpxLUZVaF8xYmotQjBIZHk1ZDVfS2dTVmlJZzZZTGdVTFNYR2k4S3pWZXlIRTdfQUxqMUtzVmNlWjlhU01BQXB2QW5R?oc=5)<br>　2026-12-28 / 選挙ドットコム
-- [文化庁が公開、加藤シゲアキ出演のチケット不正転売防止動画](https://news.google.com/rss/articles/CBMiV0FVX3lxTE90RmZ6XzU4N3g0dlZfLXA5b1J1T3psN2FwX1BjSGhSUlptT2tCSEJjT3k0RXl3NUtfUm9RR1ZlTHlxODZ3eVpFamkzd2k0a0hNSzI4V2gzSQ?oc=5)<br>　2026-12-28 / X
-- [慎重にしめ縄張り替え/世界遺産・那智の滝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uTGM1NzNtMVBwM0hIbnplV0R2MGdnS29PTjZZQlNmSHVodWZNMTBCejRFeVJ6RXpIcERQY0hzRThfQzdtT0lBV0RKamg0LWM?oc=5)<br>　2026-12-28 / AGARA 紀伊民報
-- [山梨県とさとふる、文化財の保存修理・活用を通じて持続可能な文化財保護基盤を整備し次世代へ継承するため、寄付受け付けを開始](https://news.google.com/rss/articles/CBMia0FVX3lxTE5vRzNob1ZUeFhZeXk4UWYyaFBkUUhrREREWlRPa1NKQTdGMFlhQlZsZVd1TVpNak95cVc0ZkNVRGtJanVPM1dHNzlVNF9JWVEzNS1oNV9uVTZpdmQ1YmhrZjF5c2k1b21KM0xB?oc=5)<br>　2026-12-28 / PR TIMES
-- [寄付・寄贈=四国遍路を世界遺産へ、推進協に9万2500円を 百十四銀](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9URzlTRTZuZkYxeGFIbkJ6d21pVTMxM3FLVWcwYkIwdkNiVjVGcmhNalh5RjRwdG1vY0lEQjBya2NDM0lKMHBtY1NYdw?oc=5)<br>　2026-12-28 / 47NEWS
-- [奈良県内官公庁など仕事納め 橿原市は市長が動画配信 「飛鳥・藤原」世界遺産登録の節目の年振り返る](https://news.google.com/rss/articles/CBMiX0FVX3lxTE13UDlfTm5JRDR6aWZSNUVGQ0t5NjUxaXhBTEtwOFdCRUNjaUNJXzh3ODlWVzdkZUg3UE16UTRIMXh5MVU4N0xJUURwX1cwSG1wT2R6aGV5YjFDd3pGbnVV?oc=5)<br>　2026-12-28 / 奈良新聞
-- [中世の農村景観が残る大阪府泉佐野市に全国3地域が集結。「全国中世荘園サミット」を2027年2月7日開催](https://news.google.com/rss/articles/CBMiekFVX3lxTE1lQ2tZb2dPS0JjTGg4QWFDTWgtV0RMdDJaTlNDWjF1aW1nVXJ4cjEzWktmU3Z1TXgxRUZSMnNvUFM1dFdlSllYNGRLS0I5ZC1WdjNnSTRKSGJJb25KM2V5cS1CaHNVTjQxMmNZWm1vc245WGI2WXRnb2pn?oc=5)<br>　2026-12-28 / イザ!
-- [世界遺産登録で観光客が2倍になった明日香村、オーバーツーリズム対策も必要に...村長「アクセルとブレーキの両方を踏んでいる状態」](https://news.google.com/rss/articles/CBMickFVX3lxTE0yWXBxQW5wc3hPVmRyN2lKR2ZxTi11Rm5XVzBfUWRZZnQ3TEZDcnNlcDdQUmNaSmN2QUk5aVFYSVJUR2hOOUpPWk1xS1dmTU1kZWNpdnVId2N4c2NoUFJCYjVaT3RwR2ZWVWNZbTZtUmZHZw?oc=5)<br>　2026-12-28 / 読売新聞
-- [世界の「書道」に願い込め/無形文化遺産登録で高校生](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NRUx0RHl4UjVmaWkwNm5tdUdMWjNXejRsbkhYdXpEci1DNVIyT080dkRLZHJjVTVCWjNnSWdFajlFUHduanhzWXI3aElveEk?oc=5)<br>　2026-12-28 / AGARA 紀伊民報
-- [コンテンツ支援 強まる「稼げ」の圧力 文化政策の本来の役割は...](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wWmh4aURpOEZKbTRmRDN6TlNCY3AxYl9PZFV0eFdSUnpUYmFNOWI1RmtGeTUteGZpaVgwNGNNNUd0MFlFdllaY0hwQTVsY2xPUWpMVHpPY3hNYW1hN1FIbHI3MTBsTDA?oc=5)<br>　2026-12-28 / 朝日新聞
 
 ---
 
