@@ -1,14 +1,14 @@
 # 共起ネットワーク 分析レポート
 
-生成: 2027-01-01T01:46:50+00:00
+生成: 2027-01-02T01:48:25+00:00
 
 | 項目 | 値 |
 |---|---|
-| 記事数 | 6680 |
-| 対象期間 | 1970-01-01 〜 2027-01-01 |
-| 共起単位数（文） | 9817 |
-| ノード数 | 569（絞り込み前 14104） |
-| エッジ数 | 914（絞り込み前 176136） |
+| 記事数 | 6694 |
+| 対象期間 | 1970-01-01 〜 2027-01-02 |
+| 共起単位数（文） | 9835 |
+| ノード数 | 570（絞り込み前 14125） |
+| エッジ数 | 916（絞り込み前 176360） |
 
 [Gephi Lite で開く](https://lite.gephi.org/?file=https://raw.githubusercontent.com/popy48771-collab/network/main/out/network.gexf)
 
@@ -58,8 +58,8 @@
 | 1 | 松江市 | 0.0002 | 13 |
 | 2 | YouTube | 0.0002 | 18 |
 | 3 | 配信 | 0.0002 | 25 |
-| 4 | 自律的 | 0.0002 | 9 |
-| 5 | 消費税 | 0.0001 | 15 |
+| 4 | 消費税 | 0.0001 | 15 |
+| 5 | 自律的 | 0.0001 | 9 |
 | 6 | 島根県松江市 | 0.0001 | 7 |
 | 7 | 無料配布中 | 0.0001 | 4 |
 | 8 | tver | 0.0001 | 10 |
@@ -114,24 +114,24 @@
 |---:|---|---:|---:|---:|:--:|
 | 1 | ジャパンレッド — 高梁市 | +1.000 | 1.000 | 0.000 | ★ |
 | 2 | 発祥 — 高梁市 | +1.000 | 1.000 | 0.000 | ★ |
-| 3 | NPO法人 — 事務 | +0.249 | 1.000 | 0.751 |  |
-| 4 | ウェブ会議 — ライブ | +0.225 | 1.000 | 0.775 |  |
-| 5 | 方向け — ライブ | +0.225 | 1.000 | 0.775 |  |
-| 6 | YouTube — 報道関係者 | +0.212 | 1.000 | 0.788 |  |
-| 7 | NPO法人 — 教育機関 | +0.211 | 1.000 | 0.789 |  |
-| 8 | 国際交流団体 — 事務 | +0.201 | 1.000 | 0.799 |  |
-| 9 | 日本語教育関係団体 — 事務 | +0.201 | 1.000 | 0.799 |  |
-| 10 | 長谷工 — 落語 | +0.199 | 1.000 | 0.801 |  |
-| 11 | TRCグループ — 落語 | +0.181 | 1.000 | 0.819 |  |
-| 12 | 大阪共立 — 落語 | +0.181 | 1.000 | 0.819 |  |
-| 13 | 大阪府立中央 — 落語 | +0.181 | 1.000 | 0.819 |  |
-| 14 | 身分証 — カード | +0.177 | 1.000 | 0.823 |  |
-| 15 | 任期付職員 — 採用案内 | +0.177 | 1.000 | 0.823 |  |
-| 16 | 長谷工 — 主催 | +0.176 | 1.000 | 0.824 |  |
-| 17 | ホームページ内 — 会議資料 | +0.174 | 1.000 | 0.826 |  |
-| 18 | 国際交流団体 — 教育機関 | +0.163 | 1.000 | 0.837 |  |
-| 19 | 日本語教育関係団体 — 教育機関 | +0.163 | 1.000 | 0.837 |  |
-| 20 | 民間企業等 — 事務 | +0.156 | 0.907 | 0.751 |  |
+| 3 | 天橋立 — 申請案 | +1.000 | 1.000 | 0.000 | ★ |
+| 4 | 天橋立 — 暫定リスト入り | +1.000 | 1.000 | 0.000 | ★ |
+| 5 | 申請案 — 暫定リスト入り | +1.000 | 1.000 | 0.000 | ★ |
+| 6 | NPO法人 — 事務 | +0.249 | 1.000 | 0.751 |  |
+| 7 | ウェブ会議 — ライブ | +0.225 | 1.000 | 0.775 |  |
+| 8 | 方向け — ライブ | +0.225 | 1.000 | 0.775 |  |
+| 9 | YouTube — 報道関係者 | +0.212 | 1.000 | 0.788 |  |
+| 10 | NPO法人 — 教育機関 | +0.211 | 1.000 | 0.789 |  |
+| 11 | 国際交流団体 — 事務 | +0.201 | 1.000 | 0.799 |  |
+| 12 | 日本語教育関係団体 — 事務 | +0.201 | 1.000 | 0.799 |  |
+| 13 | 長谷工 — 落語 | +0.199 | 1.000 | 0.801 |  |
+| 14 | TRCグループ — 落語 | +0.181 | 1.000 | 0.819 |  |
+| 15 | 大阪共立 — 落語 | +0.181 | 1.000 | 0.819 |  |
+| 16 | 大阪府立中央 — 落語 | +0.181 | 1.000 | 0.819 |  |
+| 17 | 身分証 — カード | +0.177 | 1.000 | 0.823 |  |
+| 18 | 任期付職員 — 採用案内 | +0.177 | 1.000 | 0.823 |  |
+| 19 | 長谷工 — 主催 | +0.176 | 1.000 | 0.824 |  |
+| 20 | ホームページ内 — 会議資料 | +0.174 | 1.000 | 0.826 |  |
 
 ## 文化施設・政策と結びついている語
 
@@ -157,28 +157,28 @@
 
 ## 最近の記事
 
-新しい順に20件（全6680件は `articles.html` / `articles.csv`）。
+新しい順に20件（全6694件は `articles.html` / `articles.csv`）。
 
+- [映像分野も対象、新進団体に最大100万円。アーツカウンシル東京がスタートアップ助成を公募](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hYWstbG9wYmR5V19nNVhrc3VCN3JvZlVzQ0d1eklnbXpPRkw0TlFjU3FXM0NtajJxVktySVNmdl9Pc1NzWWRjRlNYQm94NS0xUm1vMHVhZnI?oc=5)<br>　2027-01-02 / Brand New Creativity
+- [維新にも震災にも空襲にも耐えた...規模は世界最大級なのに、まだ世界遺産ではない「日本の中心にある城」の名前](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9kQnNIMUU2cmRZN0g4UHZSbjR0RmNIbzRTLWhuMEVFVG5OcHNTNHlLSWdNamxhMHE3UHZFSFE4UzI2YnlUOXA1THZ3VkZmZmt4M3d2cDFGMGQ?oc=5)<br>　2027-01-01 / PRESIDENT Online(プレジデントオンライン)
+- [日本のモータリゼーション到来を支えた「トヨタのベーシック乗用車」復元! 匠のワザ&最新技術で"ホイールキャップ欠品"乗り越え トヨタ博物館収蔵のパブリカ"動態保存"への道](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5od2hwN1NLbkI4aU5SVlBOTnpWaEpNZ3FRQ3ktanMxYkcwLWZzZFNtc3B3NmRURXN2aUNTQW1VVkp5X3dwUHBiRUYybw?oc=5)<br>　2027-01-01 / くるまのニュース
+- [文化観光や伝統工芸村は、観光客に多くの体験を提供します。](https://news.google.com/rss/articles/CBMilgFBVV95cUxOblRBZllMaEoxUXBxdmQwb0lWTjR6cVhOTkM3TzRzX0xKMEdUSzVJWnFYUmtmUXpsRV94NG9BQnI5Sl9GazlQQ19wckhfaHdGc2dxdmIzVFdZVE54eXdPdUMtNi1yUVBFX04zLS1rMFR3WU8yU0dDQ05DZWY2ci1SS2V0UUttQ0tjT3l0ZnVGUE1BRTBldXc?oc=5)<br>　2027-01-01 / Vietnam.vn
 - [天橋立「世界文化遺産」申請案を文化庁に提出へ...2027年度の暫定リスト入り目指す(読売新聞オンライン)](https://news.google.com/rss/articles/CBMif0FVX3lxTE9WVUpOX3BPOHBoQnZfSGdFNVJFRFA2TzB2WGZORHNueFdtWTRTcmxNOHJteVV2WDROekJxVVQ4dUVCd08xYlNWOXFSTWVXR3liN200T09HbzFOQWZFUC1rWjRYUmpIWnVHN2pSMnJNN0tlajF5NE5RWHFveXBSejA?oc=5)<br>　2027-01-01 / Yahoo!ニュース
-- [天橋立「世界文化遺産」申請案を文化庁に提出へ...2027年度の暫定リスト入り目指す](https://news.google.com/rss/articles/CBMickFVX3lxTE9JVEk1WHowZlBiVXJmbExORlRwM3pnZ0JkOFVCbnhiczZyRC1xSFUxZUJ1TXNhNlhIeFdMWS1EbUZGOXdLc05IRXVDVHBKMVhLV2FOamg5Z3Iwczc4WnA4eUpWVlJXaWNwTlRSWEZqaTY0Zw?oc=5)<br>　2027-01-01 / Infoseek
+- [天橋立「世界文化遺産」申請案を文化庁に提出へ...2027年度の暫定リスト入り目指す (読売新聞オンライン)](https://news.google.com/rss/articles/CBMijgFBVV95cUxQd0dpTTZzUXBHOE01bTlEYVpWelNCM3FjbkhSaEc1TkJqcWRLa3BzWEpyWE5kT0EwRGNWaHU0SENaWDVDOXZibTNZWWM2U3BxU0pveXBWaUozcVA4QmdmTVFyQnc0MHVGaUVITDBXSWhFenpXSjBNQ2RiM3NzSlExX1QydFZDNWNINVZWdGZB?oc=5)<br>　2027-01-01 / Yahoo!ニュース
+- [天橋立「世界文化遺産」申請案を文化庁に提出へ...2027年度の暫定リスト入り目指す (2027年1月1日掲載)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ydThxR0hIYlhQdVJoWnB6OUNhelBjaXhpUUdYYVlRY1JZYXRoVkwyV0w4OTgtc2JFTktFQWNON1pRRG5ObmlXWjJNblpUNjdpT1FIeVBGXzBWWXRnY0E?oc=5)<br>　2027-01-01 / ライブドアニュース
+- [天橋立「世界文化遺産」申請案を文化庁に提出へ...2027年度の暫定リスト入り目指す](https://news.google.com/rss/articles/CBMiZkFVX3lxTE44cWNfYVFSMDN2aUliYjJVekNwNHVXNzEtOUY0UnRBelpLaVNCZEJqbWJ5RXBnT016SEVWSzVCc2syWUZRVTZfc01vV0x1aUlWa3NudW02ZGozWG5ZS1dWMlRVSHQtZw?oc=5)<br>　2027-01-01 / 読売新聞
 - [北海道・北東北の縄文遺跡群 世界遺産登録5周年記念 東京フォーラムを開催します! [青森県]](https://news.google.com/rss/articles/CBMiS0FVX3lxTE91aDRBVGlZQXRDLUNyREItbF9ELTBzTDVUZ1RPQ3hCSUVjRVFCdTNrTlE3T0RrZVNTWC14RjY3bEFZUE1UZ1lzc2MwYw?oc=5)<br>　2027-01-01 / 47NEWS
 - [【特集 No.687】2027年新春インタビュー 熊倉浩靖氏に聞く 「日本の温泉文化」を考える](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9qTmxoamF1c1JuMmlLZUxFUzFtY2RlMW5ialhPdlI3clVDa0VmMjhkUmZhRjFSd01vUDVScDB6dkx4UTdUSnVOZUY1Zzh1UQ?oc=5)<br>　2027-01-01 / 株式会社旅行新聞新社
+- [「コイツ、動くぞ!」 自動車の“歴史”を作り出したベンツが走る! 匠のワザで“ドイツ本国も驚くトラブル”を克服 トヨタ博物館収蔵の「パテントモトールヴァーゲン」“動態保存”への道](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9waDhGMk1iY3ZKZWxybW5rbjFrZlR3am90NkxueGUxVFVjbG11M3dUTEV3MGlTTkw5aWFhbXVvaV9XREdRWFZzcl9kXzgyNmhRU1REZTBIWUJWU2Jxc1dJ?oc=5)<br>　2027-01-01 / ライブドアニュース
 - [書道、世界へ「飛翔」 小禄高校が制作パフォーマンス<ユネスコ無形文化遺産登録決定>](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rOFEzNnhfeGQ3dkZ6dTRfLU9vOGdpR1huUDlsa0pia1VpSnpVcnFrNHBydE1LZDkwSzRYTWQ1NXgtbVFRblpvdnVPUVNYY2NqRVhGYVdzRktRdUZTOU4zRw?oc=5)<br>　2026-12-31 / 琉球新報デジタル
 - [政策思考の再構築 ― 不可欠な要件](https://news.google.com/rss/articles/CBMiggFBVV95cUxQX0xEVWtvQTNRdmFDZXdlWnRtajlscDZWTTZBX2RaTUVyU2tGV1dCSkNzNXZoNEp5SWo3WTVkSlFRWGI5a0FKdWV0SGtWN0JkNGRKdG5OM3lZS1BEMktFdTZ4TVFRR1BPTWFjM09kaHpFMTJNNFJUYWV4OGhjZHVMQ0hB?oc=5)<br>　2026-12-31 / Vietnam.vn
 - [市文化協会・高野会長 文化庁が功績を表彰 茶道・華道の振興に尽力](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wSWdHV09jQ3IzSGlwMjl2dk50dkRJMVRTcTM2OE5pS19TYWtualNyS2RydDVpcC1yX282R2RBdEFBMG1Id1BaenpZSkdfZHhFVGdXd2FMYmxhbk1CeGNtbTMxM1Q?oc=5)<br>　2026-12-31 / タウンニュース
 - [奈良ホテル本館、国の重要文化財に正式指定 営業を続けるホテル単独の建物では全国初](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CdlJUZkZmZE51bjI3QWRtTkVCWjlUYzFpdmhZM28tOF9kdEZlVENBMHFrVzN5TGJIcHUyWGZ2V3BmNHVoTjRQVDFR?oc=5)<br>　2026-12-31 / ツーリズムメディアサービス
+- [博物館資料廃棄は「最終手段」 収蔵庫満杯でも許されず](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOEo1UENJQUY0c0xwWldKakFxc2lsb3lJR2pzUkVxLVdGSnh1ejd5U3J0MF9LdEwzVVdPVHU4X3dUR0NfanNFa2MtcElTUkVxQkRsdFhRdWZDd1VTQnl2T0dZMjlwb0pTNlNCbG9GbUtwNHM5UnBaMk9SQnEyWDBMWlJwMGJJMkNw?oc=5)<br>　2026-12-31 / 山陽新聞
 - [世界遺産(田辺市本宮町)で「特別体験」](https://news.google.com/rss/articles/CBMiT0FVX3lxTE55SkVacm92UXBJNEp0aGEzZEFma3UtWEt3UlZ0VldQX3IyUExXemdSY3hpeGpvMlRqMk8tdUhSSnU0QnVCUjNzeGJsRHNIOHc?oc=5)<br>　2026-12-31 / AGARA 紀伊民報
 - [ユネスコ無形文化遺産登録を契機に「書道」後押し 1月8日から群馬・太田市の文具店で児童作品展](https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLSjVreFhGYWZSWTVsZEZnNUhRa1BDdFRmZ1J0ekVpQTkxbXNUOGFxWjB3RHBFMFdmQjRjRVhzZDg5STVYdUNwODlGOHhwdjR3bW5UTWdCQWNaQQ?oc=5)<br>　2026-12-31 / 上毛新聞電子版
+- [「書は楽しい」次世代へ 13年の活動実る 書家・髙木聖雨さん<書道・ユネスコ無形文化遺産登録決定>](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nS3puY1pHdDRfNGNSRUpCMXlkc2EzVFgzWV9NUXhGOE9uMVFIN1JPYTNyNE1hQ29OWGRRcnRERm4td1pEMkdROThTQ2l4Tk8ydlVkOTViZTVVeFpxcEt3Yg?oc=5)<br>　2026-12-31 / 琉球新報デジタル
 - [「書」を絵のように味わって 岡山市中心部のホテルで展示 ユネスコ無形文化遺産登録記念し県書道連盟](https://news.google.com/rss/articles/CBMia0FVX3lxTE8wdnRadGdTREZ0SWpNUkRYSGNGWVY4dzVYcHNVRDVjRXU2bkVWSl96OVhpZE03SWNHYVM5Y1ZQZlprNExYRzd4WkU1SGt0RVRzbEFfNVV4dG1jMVBPTi1oOUd3c3NTajYwUDl3?oc=5)<br>　2026-12-31 / 山陽新聞
-- [「文化を殺すな」批判に「稼げ」の真意とは 都倉俊一・前文化庁長官(朝日新聞)](https://news.google.com/rss/articles/CBMif0FVX3lxTE45UHd0dVljWnF4V2lSbWZxZXdxUW9keXN4TlBBTXoya1lzM2J0MzZ3TE9UX0Rndm15SHZGLTdFVWdCZnd2bERQZm41bFZ0N2tvSDRkU1hVLU45Y1g2Vlc1X2ZrZWJHbF9naWxSRnlKUnNPQW54clgzMy1vNVA3WmM?oc=5)<br>　2026-12-31 / Yahoo!ニュース
-- [奈良県2026年の「顔」 世界遺産登録実現、大河ドラマ放映など](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1RMkNfeUFkdlVKQ29wM0dpcGpPSkV3OEtIc0JpOVljaUF2XzVXbFViUk1FMXpXLWFqeHBlblN0X2x6em1zOVJjUldqMA?oc=5)<br>　2026-12-30 / 47NEWS
-- [各地の食文化、観光資源に 世界中から集客図る 農水省、自治体に伴走支援|四国新聞WEB朝刊](https://news.google.com/rss/articles/CBMid0FVX3lxTE5hMU5mZGxPbzRMUXpxRmg4RDN3MEE5Sm5NZnFqbmdwZ0p5SkdXWEhDUk95cHR1YWFCaW9SZnVZYkVFVUhRU1NBNWM5UVZkSWJteXNQczRaNHlqWnJFME9Dd0RncXBvU29YT1E1ODZoaFo5UUllTzg40gF8QVVfeXFMT1FMcklfY3I2cURJNV9UM2E2eV8xaWRYRXJpUVRfR2tSNkFzQUViRktZb0k4VTg4T2V1aFVOSTRxUGFyWEx4NUN6ZmwtVkZKMDZJZEl2MUJJalNyYjJJTVdUZHkwamJScnpEUlBhVDRpZTB1bnktUUczand0RA?oc=5)<br>　2026-12-30 / 四国新聞
-- [バッテリー劣化のトヨタ「初代プリウス」 トヨタ博物館で「動態保存」するまでの“苦難の道”とは](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeHJSQ3lVUjdydUJ6a0JFVmxNT1BEaHBEZWdOUXV0QzJBM2FLWmtYZ0QwTXg3R1gwSGV6dW1jaTNXWjVUOHAxclU5MzczcGRodFFHNHMzQkN0RUw4WGsya3YzUXFzX21vczU0X242U3poWmhjaWtxX1Z6Q2F2aDV3V0FHLUdFcFpuckx2NTlR?oc=5)<br>　2026-12-30 / Yahoo!ニュース
-- [ニンビン省:文化観光分野における人材の質の向上。](https://news.google.com/rss/articles/CBMijwFBVV95cUxPeXF5V2ZuU3h4MUlXczdvOVg2Ym9IdXdHYW5kYVJPcGJaZm1QT2x1cmZfMEEtLVEzY2E1Z1Z4WDJDU0hPUzV4djNSaDdDVVFjSTlSRWZPQWE3RkdIdXY2dThoQVFFV2V2aC10b3VVMlY4ZHBjNG1uTl9LR19lcjViOS1FMnl1aFotSE9KWE1Oaw?oc=5)<br>　2026-12-30 / Vietnam.vn
-- [「海の正倉院」約8万点の国宝が眠る沖ノ島、“空白の4世紀”にヤマト王権が祈りを捧げた孤島の正体](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5rUWpILXBiY19FdVhEMTZNRDNZdFEybTMycjAxaUtfOUpaZDFhZElIZkVmdDQ1dVJJSHIzYmM3ZlEtTC1OMHRpTEUxR0dEb0tHZkV4RjN3X09NVE93YlVJ?oc=5)<br>　2026-12-30 / JBpress
-- [“バッテリー終了”したトヨタ「初代プリウス」復活! 歴史的な「初の量産ハイブリッドカー」が匠の技術&人の輪で生き返る! トヨタ博物館収蔵車“動態保存”への道](https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyMnVHOVBCRzExWG9wNm1UWGcwTnFld0ZySm0xNVczMkZScU1kaGxZYVZIMmdrQ09PZVU4X0w4alJHeWVEek5md0RWMEVyc3MydkJ6Mm1TQ0RmemhKamdZ?oc=5)<br>　2026-12-30 / ライブドアニュース
-- [“バッテリー終了”したトヨタ「初代プリウ...](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ndDd6Ry03RExnSEpfWnRROEl4TzFhMm9XbFZDTVlfci1XcWZsbHVjN2RISlFOVFJJNkRwaVZuN1pldnRFd2FjZm8zVVg?oc=5)<br>　2026-12-30 / くるまのニュース
-- ["バッテリー終了"したトヨタ「初代プリウス」復活! 歴史的な「初の量産ハイブリッドカー」が匠の技術&人の輪で生き返る! トヨタ博物館収蔵車"動態保存"への道](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9kUWxLUGJyOGJyTnhvZDVoa0tJWl9TdXFXZ1VvazlTenExX3pTdXNGanIzU1N5Qm05LUZrcjRsS2ZaY1FRRU1vQUhqcw?oc=5)<br>　2026-12-30 / くるまのニュース
 
 ---
 
